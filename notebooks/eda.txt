@@ -1,0 +1,6 @@
+import numpy as np
+import pandas as pd
+df = pd.read_csv("data/employees.csv")
+df.head()
+
+%timeit np.mean(np.arange(1000))
