@@ -11,3 +11,5 @@
 3. Data cleaning handled missing salary values and duplicate rows cleanly.
 4. Outer merge with departments identified Marketing as having no employees.
 5. Student score analysis and charts were exported to reports/.
+
+Conflict note: updated on feature/analysis branch.
