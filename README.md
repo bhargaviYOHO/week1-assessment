@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Week 1 Assessment
 
 ## Setup
@@ -13,3 +14,7 @@
 5. Student score analysis and charts were exported to reports/.
 
 Conflict note: updated on feature/analysis branch.
+=======
+
+Conflict note: updated on main branch.
+>>>>>>> main
