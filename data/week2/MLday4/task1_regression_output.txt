@@ -1,0 +1,11 @@
+Model                           MAE       RMSE         R2
+----------------------------------------------------------
+Mean Baseline              111.2007   137.8715    -0.0005
+Linear Regression            0.4765     0.5965     1.0000
+Random Forest Regressor     30.6694    41.7735     0.9081
+
+Difference between MAE and RMSE & What R-squared of 0.6 means (4 lines):
+1. MAE measures average absolute error equally across all points, whereas RMSE squares errors before averaging and penalizes large outlier errors more heavily.
+2. Both use the same target units with RMSE >= MAE, so a wider gap between them indicates larger individual prediction errors.
+3. An R-squared of 0.6 means the model explains 60% of the variance in the target variable compared to predicting the mean.
+4. The remaining 40% of target variance is unexplained by the model due to noise, missing features, or non-linear patterns.
