@@ -1,0 +1,17 @@
+Model                       AUC       F1
+----------------------------------------
+Logistic Regression      0.9042   0.5200
+Random Forest            0.9463   0.6800
+XGBoost                  0.9472   0.8364
+
+Threshold selection (Logistic Regression, recall >= 0.80):
+Threshold: 0.0629 | Recall: 0.8438 | Precision: 0.2015
+
+When to use F1 and when to use AUC (4 lines):
+1. Use F1 when evaluating predictions at a specific classification threshold and balancing precision and recall on the positive class.
+2. Use F1 when both false positives and false negatives carry real cost on skewed/imbalanced data.
+3. Use AUC to measure a model's ranking ability across all possible probability thresholds before choosing a cut-off.
+4. Use AUC when comparing overall discrimination performance across models independent of a single threshold.
+
+Precision-Recall curve vs. ROC curve on imbalanced data:
+The Precision-Recall (PR) curve is better for imbalanced data because it focuses directly on the minority positive class (precision and recall). On imbalanced data, False Positive Rate (FPR = FP / (FP + TN)) stays low due to abundant true negatives, making ROC curves look overly optimistic while the PR curve clearly exposes drops in precision.

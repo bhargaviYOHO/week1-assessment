@@ -1,0 +1,26 @@
+=== Feature Importance Table (All Features) ===
+                     feature  importance
+                  flavanoids      0.4081
+             color_intensity      0.4002
+                     proline      0.1110
+od280/od315_of_diluted_wines      0.0210
+           alcalinity_of_ash      0.0209
+                         ash      0.0202
+                  malic_acid      0.0187
+                   magnesium      0.0000
+                     alcohol      0.0000
+             proanthocyanins      0.0000
+        nonflavanoid_phenols      0.0000
+               total_phenols      0.0000
+                         hue      0.0000
+
+=== Gini Impurity (3 Lines) ===
+Line 1: Gini impurity measures how mixed the classes are inside a node (probability of misclassifying a random sample).
+Line 2: A score of 0 means all samples in that node belong to one class (pure), while higher scores mean more class mixing.
+Line 3: Decision trees choose splits that give the largest drop in weighted Gini impurity.
+
+=== First Two Splits (Plain Words - week2_decision_tree_wine.png) ===
+1. First split (Root node): The tree starts by checking whether 'color_intensity <= 3.82' (Gini = 0.658 across 142 samples). Wines with 'color_intensity <= 3.82' go left (True), and wines with higher 'color_intensity' go right (False) to separate the wine classes.
+2. Second split (Child nodes):
+   - Left branch (color_intensity <= 3.82, 51 samples): It checks 'ash <= 3.0' (Gini = 0.075) to split the samples further.
+   - Right branch (color_intensity > 3.82, 91 samples): It checks 'flavanoids <= 1.58' (Gini = 0.573) to separate the remaining classes further.

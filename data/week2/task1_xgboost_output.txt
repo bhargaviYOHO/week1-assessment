@@ -1,0 +1,12 @@
+
+=== Submission Table: learning_rate | best_iteration | test_accuracy ===
+ learning_rate  best_iteration  test_accuracy
+          0.30              30         0.9386
+          0.10              91         0.9474
+          0.03             301         0.9386
+
+=== Gradient Boosting vs. Random Forest (4 Lines) ===
+Line 1: Gradient boosting builds trees sequentially, where each new tree focuses on correcting residual errors made by previous trees.
+Line 2: Random forest builds many independent trees in parallel using bootstrap samples and combines predictions via voting or averaging.
+Line 3: Gradient boosting relies on a learning_rate (shrinkage) to step gradually and avoid overfitting, whereas random forest reduces variance by averaging decorrelated deep trees.
+Line 4: Gradient boosting can overfit if given too many trees or too high a learning rate, so early stopping and regularization (like XGBoost) are commonly used.
