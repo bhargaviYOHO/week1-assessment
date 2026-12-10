@@ -1,0 +1,4 @@
+Customer,Churn Probability,Status,Top 3 SHAP Drivers
+Customer #1,0.5742,Churn Risk,"cat__Contract_Month-to-month (+0.531), num__tenure (-0.417), cat__Contract_Two year (+0.277)"
+Customer #2,0.3563,Low Churn Risk,"num__tenure (+1.286), cat__Contract_Two year (-1.109), cat__Contract_Month-to-month (-0.734)"
+Customer #3,0.1896,Low Churn Risk,"num__tenure (-1.596), cat__Contract_Month-to-month (+0.531), cat__Contract_Two year (+0.277)"
