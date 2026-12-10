@@ -1,0 +1,26 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,InternetService,PaperlessBilling,TechSupport
+CUST-2182,44,72.15,3174.6,Month-to-month,Electronic check,DSL,Yes,No
+CUST-1587,5,102.34,511.7,Two year,Mailed check,DSL,Yes,No
+CUST-1249,71,58.18,4130.78,Month-to-month,Credit card (automatic),Fiber optic,Yes,Yes
+CUST-5763,6,28.53,171.18,Month-to-month,Mailed check,Fiber optic,Yes,No
+CUST-4266,25,72.58,1814.5,One year,Electronic check,Fiber optic,Yes,No
+CUST-4409,23,74.26,1707.98,Month-to-month,Electronic check,No,Yes,Yes
+CUST-0794,31,112.19,3477.89,Month-to-month,Electronic check,Fiber optic,Yes,No
+CUST-6158,56,75.87,4248.72,Month-to-month,Mailed check,Fiber optic,Yes,No
+CUST-2975,34,65.69,2233.46,Month-to-month,Electronic check,DSL,Yes,No
+CUST-6365,35,96.01,3360.35,Two year,Mailed check,DSL,Yes,No
+CUST-5681,57,53.65,3058.05,Month-to-month,Electronic check,Fiber optic,Yes,Yes
+CUST-6126,12,38.37,460.44,Two year,Mailed check,No,No,No
+CUST-6066,27,95.97,2591.19,Month-to-month,Mailed check,Fiber optic,No,No
+CUST-1192,12,75.23,902.76,Month-to-month,Electronic check,DSL,Yes,No
+CUST-6593,55,62.07,3413.85,Two year,Mailed check,DSL,Yes,No
+CUST-5109,20,70.21,1404.2,Month-to-month,Mailed check,DSL,Yes,Yes
+CUST-3695,46,90.17,4147.82,Month-to-month,Credit card (automatic),DSL,Yes,No
+CUST-4411,42,35.4,1486.8,Month-to-month,Mailed check,DSL,Yes,No
+CUST-5984,10,75.58,755.8,Month-to-month,Electronic check,Fiber optic,Yes,No
+CUST-5896,1,71.29,71.29,Two year,Credit card (automatic),Fiber optic,No,No
+CUST-0432,60,25.18,1510.8,Two year,Electronic check,No,No,No
+CUST-6660,4,39.62,158.48,Month-to-month,Mailed check,No,No,Yes
+CUST-4170,27,59.29,1600.83,Month-to-month,Bank transfer (automatic),Fiber optic,Yes,No
+CUST-6341,72,111.3,8013.6,Month-to-month,Bank transfer (automatic),Fiber optic,No,No
+CUST-5955,51,94.1,4799.1,Two year,Electronic check,Fiber optic,Yes,Yes

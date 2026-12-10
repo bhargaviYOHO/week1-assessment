@@ -1,0 +1,2 @@
+Model,CV ROC-AUC,CV F1
+Dummy Classifier,0.5,0.19
