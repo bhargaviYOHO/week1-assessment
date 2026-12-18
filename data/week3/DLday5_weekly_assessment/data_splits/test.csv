@@ -1,0 +1,91 @@
+text,category,priority
+refund pending for cancelled order for several days via portal from hyderabad [ref-0282],billing,urgent
+upi payment failed but amount debited from bank via chat from bengaluru [ref-0498],billing,low
+need gst invoice for annual subscription renewal via chat from mumbai [ref-0482],billing,low
+add regional language ui support for agents via phone from chennai [ref-0094],feature_request,medium
+502 bad gateway error while exporting reports via phone from chennai [ref-0386],technical,low
+502 bad gateway error while exporting reports via portal from mumbai [ref-0438],technical,low
+refund pending for cancelled order for several days via portal from delhi [ref-0556],billing,high
+sso login failing for new team members via email from hyderabad [ref-0168],account,low
+export audit logs directly to s3 bucket via portal from hyderabad [ref-0155],feature_request,urgent
+app crashes on startup after latest update via phone from bengaluru [ref-0267],technical,medium
+upi payment failed but amount debited from bank via email from chennai [ref-0496],billing,high
+password reset email never arrived in inbox via chat from bengaluru [ref-0418],account,medium
+double charged on my card for last month invoice via email from bengaluru [ref-0127],billing,high
+export audit logs directly to s3 bucket via phone from delhi [ref-0310],feature_request,high
+webhook deliveries timing out intermittently via portal from chennai [ref-0214],technical,medium
+sso login failing for new team members via phone from bengaluru [ref-0436],account,high
+need gst invoice for annual subscription renewal via phone from bengaluru [ref-0434],billing,urgent
+api rate limit returning 429 on normal traffic via email from mumbai [ref-0257],technical,low
+password reset email never arrived in inbox via phone from bengaluru [ref-0028],account,medium
+app crashes on startup after latest update via portal from hyderabad [ref-0091],technical,medium
+password reset email never arrived in inbox via email from bengaluru [ref-0236],account,high
+export audit logs directly to s3 bucket via portal from hyderabad [ref-0472],feature_request,medium
+support bulk csv import for customer tags via email from hyderabad [ref-0564],feature_request,high
+502 bad gateway error while exporting reports via phone from delhi [ref-0532],technical,medium
+refund pending for cancelled order for several days via chat from delhi [ref-0314],billing,high
+webhook deliveries timing out intermittently via chat from mumbai [ref-0538],technical,high
+502 bad gateway error while exporting reports via email from mumbai [ref-0192],technical,low
+refund pending for cancelled order for several days via email from hyderabad [ref-0424],billing,medium
+cannot sync offline notes on android device via portal from chennai [ref-0054],technical,low
+need to transfer workspace ownership to another admin via phone from bengaluru [ref-0001],account,medium
+502 bad gateway error while exporting reports via email from chennai [ref-0153],technical,high
+api rate limit returning 429 on normal traffic via portal from delhi [ref-0430],technical,medium
+please add dark mode to desktop dashboard via email from bengaluru [ref-0546],feature_request,urgent
+allow custom sla alerts on slack channels via phone from chennai [ref-0489],feature_request,medium
+password reset email never arrived in inbox via portal from chennai [ref-0128],account,urgent
+locked out after enabling two factor authentication via chat from mumbai [ref-0189],account,medium
+webhook deliveries timing out intermittently via portal from hyderabad [ref-0290],technical,urgent
+requesting account deletion and data export via portal from hyderabad [ref-0239],account,high
+please add dark mode to desktop dashboard via phone from chennai [ref-0250],feature_request,medium
+allow custom sla alerts on slack channels via chat from delhi [ref-0423],feature_request,medium
+502 bad gateway error while exporting reports via portal from mumbai [ref-0160],technical,medium
+webhook deliveries timing out intermittently via portal from bengaluru [ref-0170],technical,medium
+502 bad gateway error while exporting reports via portal from bengaluru [ref-0154],technical,low
+add regional language ui support for agents via portal from bengaluru [ref-0467],feature_request,high
+requesting account deletion and data export via chat from bengaluru [ref-0132],account,medium
+plan upgrade proration looks incorrect on statement via portal from bengaluru [ref-0104],billing,low
+app crashes on startup after latest update via phone from hyderabad [ref-0444],technical,medium
+export audit logs directly to s3 bucket via portal from hyderabad [ref-0342],feature_request,low
+refund pending for cancelled order for several days via phone from bengaluru [ref-0420],billing,high
+webhook deliveries timing out intermittently via email from mumbai [ref-0598],technical,high
+double charged on my card for last month invoice via email from hyderabad [ref-0201],billing,medium
+api rate limit returning 429 on normal traffic via email from chennai [ref-0456],technical,high
+502 bad gateway error while exporting reports via chat from bengaluru [ref-0179],technical,urgent
+refund pending for cancelled order for several days via phone from bengaluru [ref-0026],billing,medium
+plan upgrade proration looks incorrect on statement via phone from bengaluru [ref-0051],billing,medium
+locked out after enabling two factor authentication via email from bengaluru [ref-0121],account,low
+support bulk csv import for customer tags via chat from bengaluru [ref-0441],feature_request,low
+api rate limit returning 429 on normal traffic via email from hyderabad [ref-0437],technical,medium
+please add dark mode to desktop dashboard via chat from mumbai [ref-0147],feature_request,low
+app crashes on startup after latest update via portal from delhi [ref-0109],technical,high
+cannot sync offline notes on android device via chat from chennai [ref-0049],technical,urgent
+allow custom sla alerts on slack channels via portal from hyderabad [ref-0400],feature_request,medium
+allow custom sla alerts on slack channels via email from chennai [ref-0296],feature_request,medium
+need gst invoice for annual subscription renewal via portal from mumbai [ref-0241],billing,high
+requesting account deletion and data export via chat from mumbai [ref-0493],account,medium
+sso login failing for new team members via portal from chennai [ref-0086],account,high
+api rate limit returning 429 on normal traffic via chat from bengaluru [ref-0574],technical,low
+requesting account deletion and data export via chat from hyderabad [ref-0545],account,medium
+password reset email never arrived in inbox via chat from bengaluru [ref-0432],account,low
+plan upgrade proration looks incorrect on statement via portal from hyderabad [ref-0190],billing,low
+need gst invoice for annual subscription renewal via chat from chennai [ref-0579],billing,medium
+cannot sync offline notes on android device via portal from delhi [ref-0429],technical,high
+password reset email never arrived in inbox via phone from bengaluru [ref-0338],account,low
+allow custom sla alerts on slack channels via email from chennai [ref-0569],feature_request,low
+api rate limit returning 429 on normal traffic via email from bengaluru [ref-0083],technical,medium
+sso login failing for new team members via portal from delhi [ref-0204],account,high
+export audit logs directly to s3 bucket via email from chennai [ref-0234],feature_request,medium
+sso login failing for new team members via phone from chennai [ref-0172],account,medium
+password reset email never arrived in inbox via portal from delhi [ref-0229],account,high
+upi payment failed but amount debited from bank via portal from chennai [ref-0002],billing,urgent
+double charged on my card for last month invoice via phone from bengaluru [ref-0078],billing,low
+plan upgrade proration looks incorrect on statement via phone from mumbai [ref-0291],billing,high
+allow custom sla alerts on slack channels via phone from bengaluru [ref-0232],feature_request,low
+please add dark mode to desktop dashboard via portal from hyderabad [ref-0366],feature_request,medium
+password reset email never arrived in inbox via portal from mumbai [ref-0390],account,low
+need to transfer workspace ownership to another admin via portal from chennai [ref-0141],account,high
+app crashes on startup after latest update via phone from hyderabad [ref-0471],technical,medium
+double charged on my card for last month invoice via email from hyderabad [ref-0136],billing,medium
+refund pending for cancelled order for several days via email from delhi [ref-0586],billing,medium
+plan upgrade proration looks incorrect on statement via chat from mumbai [ref-0352],billing,low
