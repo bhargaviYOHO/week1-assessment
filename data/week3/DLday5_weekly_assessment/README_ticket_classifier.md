@@ -15,7 +15,15 @@ From inside `week1-assessment`:
 uvicorn data.week3.DLday5_weekly_assessment.task2_fastapi_endpoint:app --reload --port 8000
 
 pytest data/week3/DLday5_weekly_assessment/task2_fastapi_endpoint.py -v
+<<<<<<< HEAD
 curl.exe -X GET http://127.0.0.1:8000/health
 curl.exe -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" -d '{\"text\": \"I was charged twice\"}'
 curl.exe -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" -d '{\"text\": \"   \"}'
 '''
+=======
+
+curl.exe -X GET http://127.0.0.1:8000/health
+curl.exe -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" -d '{\"text\": \"I was charged twice\"}'
+curl.exe -X POST http://127.0.0.1:8000/predict -H "Content-Type: application/json" -d '{\"text\": \"   \"}'
+
+>>>>>>> 57274692c1409dafc352298bb6638747fd269828
