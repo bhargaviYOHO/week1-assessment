@@ -1,2 +1,15 @@
 
 .env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/week3/DLday5_weekly_assessment/models/distilbert_category/
+*.safetensors
+__pycache__/
+*.pyc
+.pytest_cache/
+*.safetensors
+*.bin
+*.pt
+data/week3/DLday4/saved_ticket_distilbert/
+data/week3/DLday5_weekly_assessment/models/distilbert_category/
