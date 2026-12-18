@@ -1,0 +1,5 @@
+Total words plotted : 30
+Original vector dim : 50
+PCA output shape    : (30, 2)
+Explained variance  : PC1=0.4385, PC2=0.3779, Total=0.8165
+Saved 2D PCA plot   : bonus_pca_30_words.png

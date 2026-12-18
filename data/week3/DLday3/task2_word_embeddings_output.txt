@@ -1,0 +1,16 @@
+Loaded custom WordEmbeddings space (gensim-free, dim=50)
+Top 5 nearest to 'king': man (0.6492), and (0.4972), processor (0.4854), computer (0.4440), palace (0.4258)
+Top 5 nearest to 'computer': software (0.4461), king (0.4440), man (0.2708), runs (0.2469), data (0.2072)
+Analogy (king - man + woman): queen (0.7372), memory (0.1007), data (0.0979), network (0.0802), software (0.0776)
+king - man + woman -> queen (top result, score=0.7372)
+Sentence 1: 'the user cannot log in and forgot password'
+Sentence 2: 'customer cannot sign in to account with wrong password'
+Sentence 3: 'refund was issued for the cancelled order today'
+Cosine similarity (Sentence 1 vs Sentence 2): 0.6150
+Cosine similarity (Sentence 1 vs Sentence 3): 0.2114
+
+--- Why Embeddings Capture Meaning Better Than TF-IDF (4 Lines) ---
+1. Embeddings place words into a dense, continuous vector space where words with similar meanings or contexts lie near each other.
+2. Unlike TF-IDF's sparse bag-of-words counts, embeddings recognise semantic similarity even when two texts do not share exact words.
+3. Directions and vector offsets in embedding space capture relationships and analogies that TF-IDF weights cannot represent.
+4. Averaging dense word vectors produces compact sentence representations that capture overall topic similarity more smoothly than raw term frequencies.

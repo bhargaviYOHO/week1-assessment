@@ -1,0 +1,9 @@
+--- Phase 1: Train epochs 1 to 15 ---
+Epoch 01/15 | loss: 0.6375 | val_acc: 0.9211
+Epoch 15/15 | loss: 0.0295 | val_acc: 0.9649
+Saved full checkpoint at epoch 15 -> checkpoint.pt
+Resumed from epoch 15 | checkpoint val_acc: 0.9649 | loaded val_acc: 0.9649
+--- Phase 2: Resume training epochs 16 to 30 ---
+Epoch 16/30 | loss: 0.0276 | val_acc: 0.9649
+Epoch 30/30 | loss: 0.0084 | val_acc: 0.9649
+Final validation accuracy after epoch 30: 0.9649

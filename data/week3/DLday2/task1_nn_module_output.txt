@@ -1,0 +1,26 @@
+=== 1. MLP Architecture & Parameter Count ===
+MLP(
+  (fc1): Linear(in_features=16, out_features=32, bias=True)
+  (relu): ReLU()
+  (dropout): Dropout(p=0.2, inplace=False)
+  (fc2): Linear(in_features=32, out_features=2, bias=True)
+)
+Total parameters: 610
+Trainable parameters: 610
+Sample MLP input shape: (8, 16) -> output shape: (8, 2)
+
+=== 2. nn.Embedding(10, 4) ===
+Indices tensor shape: (2, 4), dtype: torch.int64
+Embedded output shape: (2, 4, 4)
+
+=== 3. nn.BatchNorm1d on (8, 16) ===
+Normalized batch shape: (8, 16)
+Mean per feature (across 8 samples):
+[ 0. -0.  0. -0.  0.  0.  0.  0.  0. -0.  0.  0.  0. -0. -0.  0.]
+Std per feature (across 8 samples):
+[1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+
+=== 4. model.train() vs model.eval() ===
+model.train() sets training mode: Dropout randomly zeros activations, and BatchNorm1d normalizes using current batch stats while updating running mean/var.
+model.eval() sets evaluation mode: Dropout is disabled (passes all activations through), and BatchNorm1d uses stored running mean/var for consistent inference.
+Note: Neither model.train() nor model.eval() turns off autograd on its own—use torch.no_grad() during inference to skip gradient tracking.

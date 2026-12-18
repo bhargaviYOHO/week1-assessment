@@ -1,0 +1,35 @@
+=== 1. Tensor Creation (shape, dtype, device) ===
+torch.tensor   -> shape=(2, 3), dtype=torch.float32, device=cpu
+torch.zeros    -> shape=(2, 3), dtype=torch.float32, device=cpu
+torch.ones     -> shape=(2, 3), dtype=torch.float32, device=cpu
+torch.arange   -> shape=(12,), dtype=torch.int64, device=cpu
+torch.randn    -> shape=(3, 4), dtype=torch.float32, device=cpu
+
+=== 2. Slicing, Reshaping & Transpose ===
+Original (3x4):
+tensor([[ 1,  2,  3,  4],
+        [ 5,  6,  7,  8],
+        [ 9, 10, 11, 12]])
+Rows 0..1, all cols:
+tensor([[1, 2, 3, 4],
+        [5, 6, 7, 8]])
+All rows, cols 1..2:
+tensor([[ 2,  3],
+        [ 6,  7],
+        [10, 11]])
+Element [1, 2]: 7
+.view(2, 6) shape: (2, 6)
+.reshape(4, 3) shape: (4, 3)
+Transposed (.T) shape: (4, 3)
+
+=== 3. Matrix Multiplication ((3x4) @ (4x2)) ===
+(3x4) @ (4x2) -> torch.Size([3, 2])
+torch.matmul((3x4), (4x2)) -> torch.Size([3, 2])
+
+=== 4. NumPy <-> PyTorch Interop ===
+np.ndarray -> torch.Tensor: type=<class 'torch.Tensor'>, shape=(2, 3), dtype=torch.int64
+torch.Tensor -> np.ndarray: type=<class 'numpy.ndarray'>, shape=(2, 3), dtype=int64
+
+=== 5. Device Placement ===
+torch.cuda.is_available(): False
+Device: cpu

@@ -1,0 +1,6 @@
+num_workers=0 (0.0109s)
+Dataset size: 569 | batch features: torch.Size([32, 30]) | batches: 18
+num_workers=2 (9.1497s)
+Dataset size: 569 | batch features: torch.Size([32, 30]) | batches: 18
+Train size: 455 | Val size: 114
+Train batches: 15 | Val batches: 4

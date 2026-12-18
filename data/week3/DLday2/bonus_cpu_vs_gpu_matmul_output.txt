@@ -1,0 +1,5 @@
+=== Bonus Challenge: CPU vs GPU Matrix Multiplication ===
+Matrix dimensions: (2048x2048) @ (2048x2048) -> (2048x2048), dtype=torch.float32, runs=10
+CPU average time: 104.62 ms
+GPU available: False (torch.cuda.is_available() is False)
+GPU average time: N/A (running on CPU; enable a GPU runtime in Colab or use a CUDA GPU to compare)

@@ -1,0 +1,65 @@
+============================================================
+1. FILL-MASK PIPELINE ('bert-base-uncased')
+============================================================
+
+Sentence: The user could not log in because the [MASK] expired.
+  -> password     | score: 0.0996 | full: the user could not log in because the password expired.
+  -> time         | score: 0.0938 | full: the user could not log in because the time expired.
+  -> date         | score: 0.0835 | full: the user could not log in because the date expired.
+
+Sentence: Please attach the payment [MASK] so finance can verify the transfer.
+  -> ,            | score: 0.0792 | full: please attach the payment, so finance can verify the transfer.
+  -> card         | score: 0.0537 | full: please attach the payment card so finance can verify the transfer.
+  -> information  | score: 0.0392 | full: please attach the payment information so finance can verify the transfer.
+
+Sentence: Our deployment pipeline failed due to a missing [MASK] variable.
+  -> security     | score: 0.0555 | full: our deployment pipeline failed due to a missing security variable.
+  -> performance  | score: 0.0266 | full: our deployment pipeline failed due to a missing performance variable.
+  -> control      | score: 0.0265 | full: our deployment pipeline failed due to a missing control variable.
+
+============================================================
+2. TEXT GENERATION PIPELINE ('gpt2')
+============================================================
+
+Continuation 1:
+Hello there, thanks for reaching out to our support team regarding this. We'll be posting all the updates when we get them.
+
+We've been working on this for a while now and I am really
+
+Continuation 2:
+Hello there, thanks for reaching out to our support team regarding this issue.
+
+In summary, we believe that the recent change to the code-of-language code of the OS X Sierra has caused significant
+
+Continuation 3:
+Hello there, thanks for reaching out to our support team regarding this!
+
+Thank you all for your support since launch. We are always looking for new ways to improve our service and we look forward to your
+
+============================================================
+3. MODEL PARAMETER COUNTS
+============================================================
+bert-base-uncased -> Total params: 109,514,298 (109.51M) | Trainable: 109,514,298
+gpt2              -> Total params: 124,439,808 (124.44M) | Trainable: 124,439,808
+
+============================================================
+4. BERT VS GPT COMPARISON TABLE
+============================================================
++------------------+--------------------------------------------------------+------------------------------------------------------------+
+| Aspect           | BERT                                                   | GPT                                                        |
++------------------+--------------------------------------------------------+------------------------------------------------------------+
+| Architecture     | Encoder-only Transformer (bidirectional)               | Decoder-only Transformer (causal / left-to-right)          |
++------------------+--------------------------------------------------------+------------------------------------------------------------+
+| Reads / Writes   | Reads full context bidirectionally; predicts/classifies | Reads left-to-right; generates autoregressively token by token |
++------------------+--------------------------------------------------------+------------------------------------------------------------+
+| Best For         | Understanding context, classification, NER, fill-mask  | Text generation, drafting replies, completion, summarization |
++------------------+--------------------------------------------------------+------------------------------------------------------------+
+| Example Tasks    | Ticket classification, sentiment analysis, masked words | Customer support replies, story/code drafting, chat        |
++------------------+--------------------------------------------------------+------------------------------------------------------------+
+
+============================================================
+5. MODEL SELECTION RATIONALE (4 LINES)
+============================================================
+BERT reads the entire ticket bidirectionally at once, capturing full context to assign accurate labels like Billing or Technical. GPT uses a causal decoder that generates text one token at a time from preceding words, making it ideal for fluent reply drafting. Choosing BERT for classification gives reliable routing without rambling, while GPT produces natural, helpful responses tailored to the customer's issue.
+
+[Saved output to: C:\python file\week1-assessment\data\week3\DLday4\task2_bert_vs_gpt_output.txt]

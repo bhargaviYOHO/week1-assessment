@@ -1,0 +1,30 @@
+==================== SUBMISSION: TASK 1 (BACKPROP & GD) ====================
+
+--- 1. Hand Gradient at Start (x=2, t=10, w=1, b=0) ---
+dL/dw = 2*(2-10)*2 = -32
+dL/db = -16
+Start loss L = 64.0 | dL/dw = -32.0 | dL/db = -16.0
+
+--- 2. Gradient Descent (lr=0.05, 50 steps, every 10 steps) ---
+Step  0: loss = 64.000000, w = 1.0000, b = 0.0000
+Step 10: loss = 0.000061, w = 4.1969, b = 1.5984
+Step 20: loss = 0.000000, w = 4.2000, b = 1.6000
+Step 30: loss = 0.000000, w = 4.2000, b = 1.6000
+Step 40: loss = 0.000000, w = 4.2000, b = 1.6000
+After 50 steps: final loss = 0.000000, w = 4.2000, b = 1.6000
+
+--- 3. Learning Rate Comparison (0.001, 0.05, 0.5) ---
+lr = 0.001: start_loss = 64.0000 -> step49_loss = 2.3902e+01, w_end = 2.2640, b_end = 0.6320
+lr = 0.05 : start_loss = 64.0000 -> step49_loss = 2.0195e-28, w_end = 4.2000, b_end = 1.6000
+lr = 0.5  : start_loss = 64.0000 -> step49_loss = 6.4278e+60, w_end = -4056481920730333184069524783104.0000, b_end = -2028240960365166592034762391552.0000
+Saved loss plot to: C:\python file\week1-assessment\data\week3\DLday1\task1_loss_curves.png
+
+--- 4. Gradient & Why We Subtract It (4 Lines) ---
+1. A gradient is a vector of partial derivatives showing how much the loss changes for a tiny change in each parameter.
+2. It points in the direction of steepest increase (ascent) of the loss function.
+3. Subtracting the gradient moves parameters in the opposite direction (steepest descent) to reduce loss.
+4. Scaled by the learning rate, each step updates parameters steadily toward a minimum.
+
+--- 5. Batch Size and Epochs ---
+Batch size: Number of training samples processed together in one forward/backward pass before updating weights once.
+Epochs: Number of full passes over the entire training dataset (each epoch contains multiple batches if batch size < dataset size).

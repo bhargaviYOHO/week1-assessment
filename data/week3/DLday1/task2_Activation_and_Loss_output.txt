@@ -1,0 +1,26 @@
+==================== SUBMISSION: TASK 2 ====================
+
+--- 1. Softmax ---
+Input logits : [2.0, 1.0, 0.1]
+Softmax probs: [0.659 0.242 0.099]
+Exact array  : [0.659001, 0.242433, 0.098566]
+Sum of probs : 1.000000
+
+--- 2. Activation Plot (ReLU, Sigmoid, Tanh in [-6, 6]) ---
+Saved plot to: C:\python file\week1-assessment\data\week3\DLday1\task2_activations_plot.png
+
+--- 3. MSE and Cross-Entropy (3 Predictions) ---
+MSE y_true=[10.0, 20.0, 30.0], y_pred=[12.0, 19.0, 28.0] -> 3.0000
+Cross-Entropy over 3 predictions (true classes [0, 1, 2]):
+  Mean CE loss: -0.2892
+
+--- 4. Confident Wrong vs Uncertain Prediction (True Class = 0) ---
+Uncertain prediction [0.34, 0.33, 0.33] -> CE = 1.0788
+Confident wrong prediction [0.01, 0.98, 0.01] -> CE = 4.6052
+Takeaway: Confident wrong prediction incurs a much higher cross-entropy penalty than an uncertain one.
+
+--- 5. Output Activation & Loss Choice (4 Lines) ---
+1. House price (regression): Linear/identity activation at output with MSELoss (or Huber/MAE).
+2. Spam yes/no (binary classification): Sigmoid activation with Binary Cross-Entropy (BCEWithLogitsLoss).
+3. 5-class image label (multi-class classification): Softmax activation with CrossEntropyLoss.
+4. Summary: Continuous values use linear + MSE, binary probabilities use sigmoid + BCE, and mutually exclusive classes use softmax + cross-entropy.
