@@ -1,0 +1,26 @@
+--- Tokenised Support Tickets ---
+Ticket 1: ['i', 'was', 'charged', 'twice', 'for', 'my', 'subscription']
+Ticket 2: ['the', 'app', 'crashes', 'when', 'i', 'open', 'settings']
+Ticket 3: ['please', 'reset', 'my', 'password', 'cannot', 'log', 'in']
+Ticket 4: ['refund', 'not', 'received', 'for', 'cancelled', 'order']
+Ticket 5: ['error', '500', 'when', 'uploading', 'a', 'file']
+Ticket 6: ['how', 'do', 'i', 'change', 'my', 'registered', 'email']
+
+TF-IDF Matrix Shape: (6, 32)
+Top words of Ticket 1: [('was', 0.4406), ('twice', 0.4406), ('subscription', 0.4406), ('charged', 0.4406), ('for', 0.3613)]
+
+Query: 'cannot log in to my account'
+  Similarity with Ticket 1 ('I was charged twice for my subscription'): 0.1132
+  Similarity with Ticket 2 ('The app crashes when I open settings'): 0.0000
+  Similarity with Ticket 3 ('Please reset my password, cannot log in'): 0.7328
+  Similarity with Ticket 4 ('Refund not received for cancelled order'): 0.0000
+  Similarity with Ticket 5 ('Error 500 when uploading a file'): 0.0000
+  Similarity with Ticket 6 ('How do I change my registered email'): 0.1098
+Most similar ticket: Ticket 3 -> 'Please reset my password, cannot log in' (score: 0.7328)
+
+LogisticRegression Accuracy on 30-ticket set (test split): 0.8333
+
+--- What TF-IDF Measures (3 Lines) ---
+TF-IDF measures how important a word is to a specific document relative to a collection of documents.
+Term Frequency (TF) increases when a word appears often in a ticket, while Inverse Document Frequency (IDF) penalises common words.
+As a result, distinctive domain terms get higher weights than generic words shared across many tickets.

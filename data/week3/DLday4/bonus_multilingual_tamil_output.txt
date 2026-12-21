@@ -1,0 +1,26 @@
+============================================================
+BONUS CHALLENGE: MULTILINGUAL TOKENIZER ON TAMIL TEXT
+============================================================
+
+Tamil Sentence 1: நான் இன்று பெங்களூருவில் இருந்து வேலை செய்கிறேன்.
+Tokens         : ['<s>', '▁நான்', '▁இன்று', '▁பெங்களூர', 'ு', 'வில்', '▁இருந்து', '▁வேலை', '▁செய்கிற', 'ேன்', '.', '</s>']
+Token Count    : 12
+input_ids      : [0, 12949, 29005, 241683, 3686, 14861, 28311, 33988, 175561, 12515, 5, 2]
+attention_mask : [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+<unk> Count    : 0
+
+Tamil Sentence 2: புதிய மாடல் மிகவும் வேகமாகவும் துல்லியமாகவும் இயங்குகிறது.
+Tokens         : ['<s>', '▁புதிய', '▁மா', 'டல்', '▁மிகவும்', '▁வேக', 'மாக', 'வும்', '▁து', 'ல்ல', 'ிய', 'மாக', 'வும்', '▁இயங்க', 'ுகிறது', '.', '</s>']
+Token Count    : 17
+input_ids      : [0, 28268, 17984, 68517, 80162, 157649, 10239, 11772, 31953, 27957, 7016, 10239, 11772, 220807, 58594, 5, 2]
+attention_mask : [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+<unk> Count    : 0
+
+============================================================
+OBSERVATIONS
+============================================================
+1. XLM-RoBERTa uses SentencePiece (Unigram subword tokenization), so it splits Tamil words into subword pieces prefixed with '▁' (word boundary) rather than WordPiece '##'.
+2. Because Tamil is included in XLM-RoBERTa's multilingual pretraining corpus and 250k vocabulary, Tamil characters/morphemes are preserved cleanly without falling back to <unk> (unlike English-only models such as distilbert-base-uncased or bert-base-uncased, which heavily fragment or <unk> non-Latin scripts).
+3. Agglutinative Tamil words with case/verb suffixes break into multiple subword pieces, increasing sequence length compared to short English sentences.
+
+[Saved output to: C:\python file\week1-assessment\data\week3\DLday4\bonus_multilingual_tamil_output.txt]

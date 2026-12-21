@@ -1,0 +1,18 @@
+=== 1. Initial Gradients (Hand Calculation Check) ===
+w.grad = -32.0, b.grad = -16.0
+
+=== 2. Manual Gradient Descent (30 steps, lr=0.01) ===
+Step  1 -> loss=64.000000, w=1.3200, b=0.1600
+Step 10 -> loss=9.606059, w=3.0842, b=1.0421
+Step 20 -> loss=1.167873, w=3.8110, b=1.4055
+Step 30 -> loss=0.141986, w=4.0643, b=1.5322
+
+=== 3. Forgetting grad.zero_() (Gradient Accumulation) ===
+Unzeroed Step 1 -> w.grad=-32.00, b.grad=-16.00, loss=64.0000
+Unzeroed Step 2 -> w.grad=-60.80, b.grad=-30.40, loss=51.8400
+Unzeroed Step 3 -> w.grad=-83.52, b.grad=-41.76, loss=32.2624
+
+=== 4. requires_grad vs detach() ===
+requires_grad=True tells PyTorch autograd to track operations on a tensor so .backward() can compute its gradients.
+detach() returns a new tensor sharing the same underlying data buffer but removed from the computation graph (no gradient tracking).
+Example: sample.requires_grad=True, detached.requires_grad=False

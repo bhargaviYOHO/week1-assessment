@@ -1,0 +1,14 @@
+==================== BONUS CHALLENGE: STEPLR SCHEDULER ====================
+Config: epochs=100, initial_lr=0.05, step_size=25, gamma=0.5
+
+--- Learning Rate Over Time (Selected Epochs) ---
+Epoch   1: lr = 0.050000 | train_loss = 0.6423
+Epoch  25: lr = 0.050000 | train_loss = 0.2143
+Epoch  26: lr = 0.025000 | train_loss = 0.2072
+Epoch  50: lr = 0.025000 | train_loss = 0.1430
+Epoch  51: lr = 0.012500 | train_loss = 0.1406
+Epoch  75: lr = 0.012500 | train_loss = 0.1203
+Epoch  76: lr = 0.006250 | train_loss = 0.1194
+Epoch 100: lr = 0.006250 | train_loss = 0.1123
+
+Saved LR schedule chart to: C:\python file\week1-assessment\data\week3\DLday1\bonus_steplr_lr_schedule.png

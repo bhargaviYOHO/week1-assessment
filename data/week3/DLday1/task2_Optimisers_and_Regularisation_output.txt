@@ -1,0 +1,27 @@
+==================== SUBMISSION: TASK 2 (OPTIMISERS & REGULARISATION) ====================
+
+--- 1. Optimisers (100 Epochs on make_moons) ---
+SGD            : start_train_loss=0.6423 -> final_train_loss=0.0801, final_val_loss=0.0383
+SGD + Momentum : start_train_loss=0.5131 -> final_train_loss=0.0818, final_val_loss=0.0356
+Adam           : start_train_loss=0.4163 -> final_train_loss=0.0705, final_val_loss=0.0462
+Saved optimiser loss chart to: C:\python file\week1-assessment\data\week3\DLday1\task2_optimisers_loss_curves.png
+
+--- 2. Dropout(0.3) + BatchNorm1d & Early Stopping (patience=10) ---
+Base MLP final validation loss                : 0.0462 (min: 0.0281)
+Dropout(0.3) + BatchNorm1d final val loss     : 0.0618 (min: 0.0548)
+Early Stopping stopped at epoch               : 31 / 100
+Early Stopping best validation loss           : 0.0548
+Saved regularisation val loss chart to        : C:\python file\week1-assessment\data\week3\DLday1\task2_regularisation_val_loss.png
+
+--- 3. Adam vs AdamW (Weight Decay Difference - 3 Lines) ---
+1. Standard Adam couples L2 weight decay directly into the gradient before adaptive moment scaling, distorting effective decay for parameters with large gradients.
+2. AdamW decouples weight decay from gradient updates and applies shrinkage directly to the weights each step.
+3. Because of decoupled weight decay, AdamW provides cleaner, more consistent regularisation and often better generalisation than Adam with L2 penalty.
+
+--- 4. Hyperparameter Table (Too High vs Too Low) ---
+| Hyperparameter | Too Low | Too High |
+|---|---|---|
+| Learning rate | Slow convergence; may get stuck in plateaus or suboptimal minima. | Unstable updates; loss may oscillate or diverge/explode. |
+| Batch size | Noisy gradients; slower per-epoch throughput due to less parallelism. | Weaker generalisation (risk of sharp minima); higher memory usage. |
+| Epochs | Underfitting; model stops before learning underlying patterns. | Overfitting; training loss drops while validation loss starts rising. |
+| Weight decay | Weak shrinkage; higher risk of overfitting weights to training noise. | Underfitting; overly shrunk weights limit model expressiveness. |

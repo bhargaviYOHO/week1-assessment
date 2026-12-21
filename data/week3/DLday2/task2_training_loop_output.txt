@@ -1,0 +1,20 @@
+=== 1. Dataset & Tensors ===
+Train shape: (341, 30), Val shape: (114, 30), Test shape: (114, 30)
+
+=== 2. Training Loop (50 Epochs: zero_grad -> forward -> loss -> backward -> step) ===
+Epoch  1: train loss 0.7493, val accuracy 0.7895
+Epoch 10: train loss 0.1968, val accuracy 0.9474
+Epoch 20: train loss 0.0898, val accuracy 0.9649
+Epoch 30: train loss 0.0669, val accuracy 0.9737
+Epoch 40: train loss 0.0530, val accuracy 0.9737
+Epoch 50: train loss 0.0381, val accuracy 0.9737
+
+Saved training & validation plot to: task2_training_loop_curves.png
+
+=== 3. PyTorch Test Evaluation (model.eval() + torch.no_grad()) ===
+PyTorch MLP Test Loss:     0.1079
+PyTorch MLP Test Accuracy: 0.9474
+
+=== 4. Comparison with Scikit-Learn Logistic Regression ===
+Sklearn LogisticRegression Val Accuracy:  0.9912 | Test Accuracy: 0.9825
+PyTorch MLP                Val Accuracy:  0.9737 | Test Accuracy: 0.9474

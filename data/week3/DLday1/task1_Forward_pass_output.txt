@@ -1,0 +1,38 @@
+==================== SUBMISSION: TASK 1 ====================
+
+--- 1. Printed Shapes ---
+W1: 3x4
+b1: 4
+W2: 4x1
+b2: 1
+
+--- 2. Forward Pass Outputs ---
+Input x                       : [ 0.5 -1.2  3. ]
+Hidden pre-activation (z1)    : [ 0.73080081  1.7078571   2.02846382 -5.80345816]
+Hidden values (ReLU output a1): [0.73080081 1.7078571  2.02846382 0.        ]
+Output pre-activation (z2)    : [1.40827758]
+Output probability (Sigmoid)  : [0.80349413]
+
+--- 3. Diagram ---
+==================== SUBMISSION DIAGRAM ====================
+
+  Input Layer (3)        Hidden Layer (4, ReLU)       Output Layer (1, Sigmoid)
+
+   x0 =   0.5  --\
+                       +-->  h0  (ReLU)  --\
+   x1 =  -1.2  --+-->  h1  (ReLU)  ---+-->  y_hat (Sigmoid) = 0.8035
+                       +-->  h2  (ReLU)  --/
+   x2 =   3.0  --/    \->  h3  (ReLU)  -/
+
+  Hidden values (a1): [0.7308, 1.7079, 2.0285, 0.0000]
+
+  Shapes Summary:
+  • Input x  : shape (3,)   (3 features)
+  • W1       : 3x4 (shape (3, 4)) -> weights from 3 inputs to 4 hidden neurons
+  • b1       : 4   (shape (4,))   -> bias for each of the 4 hidden neurons
+  • a1       : shape (4,)   (4 hidden outputs after ReLU)
+  • W2       : 4x1 (shape (4, 1)) -> weights from 4 hidden neurons to 1 output neuron
+  • b2       : 1   (shape (1,))   -> bias for the 1 output neuron
+  • y_hat    : shape (1,)   (output probability in [0, 1])
+
+============================================================

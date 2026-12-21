@@ -1,0 +1,8 @@
+Epoch 01/30 | loss: 0.6375 | val_acc: 0.9211
+Epoch 10/30 | loss: 0.0438 | val_acc: 0.9649
+Epoch 20/30 | loss: 0.0209 | val_acc: 0.9649
+Epoch 30/30 | loss: 0.0081 | val_acc: 0.9649
+Validation Accuracy before saving : 0.964912
+Validation Accuracy after loading  : 0.964912
+Identical accuracy confirmed       : True
+Sample prediction -> label: 0, probability: 1.0000
