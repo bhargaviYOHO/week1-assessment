@@ -1,0 +1,41 @@
+# Task 2: TF-IDF + Logistic Regression Baseline Report
+
+## Category Model
+- Best params: {'clf__C': 0.1, 'tfidf__ngram_range': (1, 1)}
+- CV Macro F1: 1.0
+- Val Accuracy: 1.0
+- Val Macro F1: 1.0
+- Labels: ['account', 'billing', 'feature_request', 'technical']
+- Confusion Matrix: [[22, 0, 0, 0], [0, 23, 0, 0], [0, 0, 19, 0], [0, 0, 0, 26]]
+
+## Priority Model
+- Best params: {'clf__C': 10.0, 'tfidf__ngram_range': (1, 2)}
+- CV Macro F1: 0.2673
+- Val Accuracy: 0.3111
+- Val Macro F1: 0.2289
+- Labels: ['high', 'low', 'medium', 'urgent']
+- Confusion Matrix: [[6, 8, 8, 0], [6, 4, 13, 1], [5, 11, 18, 0], [1, 3, 6, 0]]
+
+## Top 10 Confusing Examples (Category)
+1. true=feature_request | pred=feature_request | margin=0.158 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="allow custom sla alerts on slack channels via portal from mumbai [ref-0133]"
+2. true=feature_request | pred=feature_request | margin=0.163 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="allow custom sla alerts on slack channels via portal from hyderabad [ref-0594]"
+3. true=account | pred=account | margin=0.172 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="requesting account deletion and data export via chat from mumbai [ref-0522]"
+4. true=account | pred=account | margin=0.182 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="requesting account deletion and data export via email from mumbai [ref-0440]"
+5. true=account | pred=account | margin=0.186 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="requesting account deletion and data export via email from chennai [ref-0252]"
+6. true=feature_request | pred=feature_request | margin=0.201 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="please add dark mode to desktop dashboard via chat from chennai [ref-0347]"
+7. true=feature_request | pred=feature_request | margin=0.203 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="please add dark mode to desktop dashboard via email from bengaluru [ref-0112]"
+8. true=feature_request | pred=feature_request | margin=0.207 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="please add dark mode to desktop dashboard via phone from delhi [ref-0375]"
+9. true=account | pred=account | margin=0.219 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="password reset email never arrived in inbox via email from mumbai [ref-0142]"
+10. true=billing | pred=billing | margin=0.231 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="upi payment failed but amount debited from bank via chat from hyderabad [ref-0596]"
+
+## Top 10 Confusing Examples (Priority)
+1. true=low | pred=high | margin=0.001 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="requesting account deletion and data export via chat from mumbai [ref-0522]"
+2. true=low | pred=urgent | margin=0.003 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="cannot sync offline notes on android device via portal from hyderabad [ref-0577]"
+3. true=low | pred=medium | margin=0.012 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="upi payment failed but amount debited from bank via phone from hyderabad [ref-0410]"
+4. true=high | pred=medium | margin=0.015 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="cannot sync offline notes on android device via email from mumbai [ref-0480]"
+5. true=high | pred=medium | margin=0.021 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="need to transfer workspace ownership to another admin via phone from hyderabad [ref-0507]"
+6. true=low | pred=medium | margin=0.023 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="webhook deliveries timing out intermittently via phone from mumbai [ref-0138]"
+7. true=medium | pred=high | margin=0.029 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="webhook deliveries timing out intermittently via phone from chennai [ref-0115]"
+8. true=high | pred=medium | margin=0.034 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="sso login failing for new team members via portal from mumbai [ref-0034]"
+9. true=urgent | pred=medium | margin=0.049 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="refund pending for cancelled order for several days via chat from chennai [ref-0599]"
+10. true=high | pred=low | margin=0.051 | guess=Template phrasing overlap or [ref-xxxx] token noise | text="upi payment failed but amount debited from bank via phone from mumbai [ref-0461]"

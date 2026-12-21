@@ -1,0 +1,14 @@
+# Bonus: TF-IDF Word vs Character N-Grams Comparison
+
+| target | features | C | val_accuracy | val_macro_f1 |
+| --- | --- | --- | --- | --- |
+| category | word_1_2 | 0.1 | 1.0 | 1.0 |
+| category | char_wb_3_5 | 0.1 | 1.0 | 1.0 |
+| category | word_plus_char | 0.1 | 1.0 | 1.0 |
+| priority | word_1_2 | 10.0 | 0.3111 | 0.2289 |
+| priority | char_wb_3_5 | 10.0 | 0.3667 | 0.2966 |
+| priority | word_plus_char | 10.0 | 0.3444 | 0.2823 |
+
+## Takeaways
+- `word_plus_char` combines word n-grams `(1, 2)` with `char_wb` n-grams `(3, 5)` via `FeatureUnion`.
+- Character n-grams help with typos, prefixes/suffixes, and ID/code patterns, though on clean synthetic templates word features already perform strongly.
