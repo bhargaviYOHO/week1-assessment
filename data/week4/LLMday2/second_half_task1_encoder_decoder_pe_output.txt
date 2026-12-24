@@ -1,0 +1,33 @@
+Week 4 - Day 2 (Second Half) | Task 1 Output
+==========================================================
+Comparison Table: Encoder-only (BERT-style) vs Decoder-only (GPT-style)
+- How it reads: Encoder = bidirectional (all tokens); Decoder = causal/left-to-right (masked future).
+- What it outputs: Encoder = contextual token/sequence representations; Decoder = next-token probability distribution.
+- Best tasks: Encoder = classification, NER, QA, embeddings; Decoder = chat, generation, coding, reasoning.
+- Example models: Encoder = BERT, RoBERTa, DeBERTa; Decoder = GPT-2, GPT-4o, Llama, Gemini.
+
+Sinusoidal Positional Encoding Matrix (10 x 8):
+[[ 0.    ,  1.    ,  0.    ,  1.    ,  0.    ,  1.    ,  0.    ,  1.    ],
+ [ 0.8415,  0.5403,  0.0998,  0.995 ,  0.01  ,  1.    ,  0.001 ,  1.    ],
+ [ 0.9093, -0.4161,  0.1987,  0.9801,  0.02  ,  0.9998,  0.002 ,  1.    ],
+ [ 0.1411, -0.99  ,  0.2955,  0.9553,  0.03  ,  0.9996,  0.003 ,  1.    ],
+ [-0.7568, -0.6536,  0.3894,  0.9211,  0.04  ,  0.9992,  0.004 ,  1.    ],
+ [-0.9589,  0.2837,  0.4794,  0.8776,  0.05  ,  0.9988,  0.005 ,  1.    ],
+ [-0.2794,  0.9602,  0.5646,  0.8253,  0.06  ,  0.9982,  0.006 ,  1.    ],
+ [ 0.657 ,  0.7539,  0.6442,  0.7648,  0.0699,  0.9976,  0.007 ,  1.    ],
+ [ 0.9894, -0.1455,  0.7174,  0.6967,  0.0799,  0.9968,  0.008 ,  1.    ],
+ [ 0.4121, -0.9111,  0.7833,  0.6216,  0.0899,  0.996 ,  0.009 ,  1.    ]]
+
+Why Word Order Is Lost Without Positional Encoding (4 lines):
+1. Self-attention computes pairwise dot products over sets of vectors, which is permutation-equivariant.
+2. Swapping two tokens simply swaps their corresponding rows in the attention output.
+3. Sentences like 'Dog bites man' and 'Man bites dog' would produce identical bag-of-context signals.
+4. Adding positional encodings injects unique position signatures so order and distance remain distinguishable.
+
+Hugging Face Examples (fill-mask & text-generation):
+BERT fill-mask: the capital of india is mumbai. (score=0.1768)
+GPT-2 text-generation: Transformers changed NLP because of the lack of a DSP.
+
+The first few characters of the series are the first
+
+Heatmap saved to: C:\python file\week1-assessment\data\week4\LLMday2\second_half_task1_pe_heatmap.png

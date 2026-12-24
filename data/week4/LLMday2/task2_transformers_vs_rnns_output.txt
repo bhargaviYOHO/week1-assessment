@@ -1,0 +1,23 @@
+Week 4 - Day 2 (Second Half) | Task 2: Transformers vs RNNs Output
+================================================================
+Toy Task: Binary classification of whether a 6-digit sequence is sorted (non-decreasing).
+Dataset: 1200 samples (960 train / 240 test), epochs=35, lr=0.01
+
+Comparison Results:
+  nn.LSTM (1 layer, hidden=32)          -> Accuracy: 1.0000 | Test Loss: 0.0011 | Time: 0.5327s
+  nn.TransformerEncoder (2 layers, d=32)-> Accuracy: 1.0000 | Test Loss: 0.0015 | Time: 1.3738s
+
+4 Reasons Transformers Replaced RNNs:
+1. Parallelism: Self-attention processes all tokens simultaneously during training instead of stepping sequentially.
+2. Long-range attention: Any token can directly attend to any other token in one hop, shortening dependency paths.
+3. Scaling: Transformer blocks scale predictably with more parameters, data, and GPU/TPU compute.
+4. Transfer learning: Large pretrained backbones adapt efficiently to downstream tasks via fine-tuning or prompting.
+
+Vanishing Gradient Problem (4 lines):
+1. Backpropagation through time multiplies gradient matrices across many sequential steps.
+2. When singular values are below 1, gradients shrink exponentially before reaching early layers.
+3. Early weights receive almost no update signal, hurting learning over long sequences.
+4. Transformers reduce this bottleneck using residual connections and direct attention shortcuts.
+
+150-Word Explanation for a Non-Technical Manager:
+ChatGPT-style models write by predicting one small piece of text—called a token—at a time, much like completing a sentence one word at a time rather than drafting a whole memo at once. First, your prompt is split into tokens and turned into numbers. Next, the model uses attention to weigh which earlier words matter most—for example, linking a pronoun back to a customer name or policy rule. It then scores every candidate next token in its vocabulary and picks one based on probability and creativity settings. That chosen token is appended to the conversation, and the cycle repeats until the answer finishes. For a manager, this explains two practical realities: longer prompts and longer answers take more compute and time, and clear context up front guides every subsequent step toward accurate, reliable results.

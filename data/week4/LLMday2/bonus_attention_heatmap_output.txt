@@ -1,0 +1,13 @@
+Week 4 - Day 2 | LLM Fundamentals - Bonus Challenge Output
+============================================================
+Tokens: ['Tok_0', 'Tok_1', 'Tok_2', 'Tok_3']
+Heatmap File: bonus_attention_heatmap.png
+
+Attention Weight Matrix (4x4):
+[[5.70000e-04, 9.99084e-01, 3.26000e-04, 2.00000e-05],
+ [2.56578e-01, 2.00000e-06, 1.97000e-04, 7.43222e-01],
+ [2.64983e-01, 3.35355e-01, 9.92110e-02, 3.00451e-01],
+ [1.60000e-05, 9.99838e-01, 1.46000e-04, 0.00000e+00]]
+
+Row Sums Verification (each should be 1.0):
+[1., 1., 1., 1.]

@@ -1,0 +1,53 @@
+Week 4 - Day 2 | LLM Fundamentals - Task 1 Output
+======================================================
+Input X (4x3):
+[[ 1.7641  0.4002  0.9787]
+ [ 2.2409  1.8676 -0.9773]
+ [ 0.9501 -0.1514 -0.1032]
+ [ 0.4106  0.144   1.4543]]
+
+Q (4x3):
+[[ 1.7824 -0.0234 -1.7978]
+ [ 2.0226  3.8976  3.1065]
+ [ 0.6402 -0.0224  0.7163]
+ [ 0.8158 -0.9769 -3.56  ]]
+
+K (4x3):
+[[ 1.8781  2.4431  0.1472]
+ [ 5.8865 -2.277  -3.0136]
+ [ 0.2968  0.8832 -0.8637]
+ [ 0.3231  2.3745  1.8387]]
+
+V (4x3):
+[[ 0.6848  1.7047 -1.8826]
+ [-4.5544 -0.9774 -1.3189]
+ [ 0.32    0.2878 -0.8272]
+ [ 1.5675  1.8537 -0.9053]]
+
+Scaled Scores (4x4):
+[[ 1.7469  9.2166  1.19   -1.6081]
+ [ 7.9549 -3.6549  0.7849  9.0185]
+ [ 0.7235  0.959  -0.2589  0.8491]
+ [-0.7959 10.2511  1.4169 -4.9664]]
+
+Attention Weight Matrix (4x4):
+[[5.70000e-04 9.99084e-01 3.26000e-04 2.00000e-05]
+ [2.56578e-01 2.00000e-06 1.97000e-04 7.43222e-01]
+ [2.64983e-01 3.35355e-01 9.92110e-02 3.00451e-01]
+ [1.60000e-05 9.99838e-01 1.46000e-04 0.00000e+00]]
+
+Row Sums Verification:
+[1. 1. 1. 1.]
+
+Context Output (weights @ V, 4x3):
+[[-4.5497 -0.9754 -1.3191]
+ [ 1.3408  1.8152 -1.156 ]
+ [-0.8432  0.7095 -1.2952]
+ [-4.5536 -0.9772 -1.3189]]
+
+Query, Key, Value Analogy (Library / Search):
+1. Query (Q) is the search term you enter to find what you need.
+2. Key (K) is the spine label or index tag on every book.
+3. Q @ K.T / sqrt(d) scores how well each book matches the query.
+4. Softmax converts row scores into probabilities summing to 1.
+5. Value (V) is the book content blended by those weights into the output.

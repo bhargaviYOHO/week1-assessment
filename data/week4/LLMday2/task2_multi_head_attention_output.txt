@@ -1,0 +1,31 @@
+Week 4 - Day 2 | LLM Fundamentals - Task 2 Output
+========================================================
+Model config: d_model=4, num_heads=2, head_dim=2
+
+Head 0 Attention Weights (4x4):
+[[0.8058, 0.053 , 0.0298, 0.1114],
+ [0.6472, 0.0975, 0.0623, 0.193 ],
+ [0.0373, 0.2953, 0.5999, 0.0675],
+ [0.3553, 0.066 , 0.0281, 0.5506]]
+
+Head 1 Attention Weights (4x4):
+[[3.173e-01, 3.103e-01, 3.723e-01, 1.000e-04],
+ [3.264e-01, 3.117e-01, 3.619e-01, 1.000e-04],
+ [1.320e-02, 1.260e-02, 1.050e-02, 9.637e-01],
+ [1.810e-02, 1.180e-02, 5.800e-03, 9.642e-01]]
+
+Projected Multi-Head Output (4x4):
+[[-0.8884, -0.519 ,  0.5664, -2.7171],
+ [-0.5456, -0.1975,  0.6624, -2.0721],
+ [-0.1659, -2.7158,  4.6869,  4.7398],
+ [ 0.4589,  0.355 ,  4.017 ,  3.7459]]
+
+Why Several Heads Are Better Than One (4 lines):
+1. Different heads can specialize in distinct relationships (syntax, coreference, or local context).
+2. Subspace projections let the model attend to multiple positions in parallel rather than averaging.
+3. Concatenation plus output projection blends complementary cues into a richer token representation.
+4. Redundancy across heads improves robustness when one head's focus is noisy or ambiguous.
+
+Decoder Causal Mask Explanation:
+A causal (look-ahead) mask sets future token scores to -inf before softmax so position t
+can only attend to positions <= t, preserving autoregressive generation and preventing leakage.

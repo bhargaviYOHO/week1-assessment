@@ -1,0 +1,15 @@
+Week 4 - Day 2 (Second Half) | Bonus Challenge: KV Caching
+================================================================
+What is KV Caching & Why It Speeds Up Generation:
+KV caching (Key-Value caching) stores previously computed Key (K) and Value (V) tensors for all past tokens in GPU/HBM memory during autoregressive decoding. At step t+1, the model computes Q, K, and V only for the single new token, appends K and V to the cache, and computes attention against the cached history. This avoids redundant matrix multiplications for earlier tokens, lowering latency and boosting throughput at the cost of higher VRAM/HBM usage.
+
+Key Trade-offs:
+- Compute savings: Reuses K and V projections across decoding steps instead of recomputing.
+- Latency & throughput: Lower TPOT and higher tokens/sec for long responses.
+- Memory trade-off: Scales with batch_size * num_layers * seq_len * kv_heads * head_dim.
+
+Simulation (T=128 tokens):
+  Without KV cache cumulative K/V steps: 8256
+  With KV cache cumulative K/V steps:    128
+  Average compute speedup factor:      64.50x
+  Graph file:                          bonus_kv_caching_speedup.png
