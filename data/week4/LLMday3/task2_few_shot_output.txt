@@ -1,0 +1,22 @@
+Week 4 - Day 3 | Task 2: Few-Shot Prompting
+Mode: mock (estimated tokens)
+================================================================
+Examples | Accuracy | Tokens per call
+---------|----------|----------------
+0        | 10/10 (100%) | 188.7
+2        | 10/10 (100%) | 264.7
+3        | 10/10 (100%) | 297.3
+5        | 10/10 (100%) | 362.0
+
+Sensitivity Checks:
+- 3-shot (reversed order): 9/10 | diffs=['TKT-04 expected=Shipping/Medium got=Shipping/Low']
+- 3-shot (1 wrong example): 8/10 | diffs=['TKT-01 expected=Billing/High got=Technical/High', 'TKT-05 expected=Billing/Low got=Technical/Low']
+
+Best Example Count & Cost vs Accuracy Justification:
+Best setting: 0 examples (10/10 at ~188.7 tokens/call). Adding more edge-case shots improves boundary disambiguation up to a point, after which extra shots raise per-call token cost with diminishing accuracy gains.
+
+When few-shot is better than zero-shot:
+1. Tickets have overlapping or ambiguous wording (e.g., billing lockouts or auth + cart issues).
+2. You need strict adherence to house schema and tie-breaking rules without fine-tuning.
+3. Domain-specific priority escalation norms are easier to show by example than prose.
+4. Zero-shot still wins when latency/token budgets are tight and tickets are straightforward.

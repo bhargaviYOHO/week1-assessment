@@ -1,0 +1,15 @@
+Week 4 - Day 3 | Bonus Challenge: Dynamic Few-Shot via Embeddings
+Mode: offline-tfidf | top_k=3
+====================================================================
+Accuracy: 10/10 (100%) | Avg tokens/call: 301.2
+--------------------------------------------------------------------
+[OK] TKT-01 expected=Billing/High pred=Billing/High | top=EX-06(0.08), EX-08(0.08), EX-02(0.08)
+[OK] TKT-02 expected=Technical/Critical pred=Technical/Critical | top=EX-04(0.08), EX-06(0.04), EX-01(0.04)
+[OK] TKT-03 expected=Account/Medium pred=Account/Medium | top=EX-01(0.08), EX-05(0.06), EX-02(0.00)
+[OK] TKT-04 expected=Shipping/Medium pred=Shipping/Medium | top=EX-06(0.13), EX-01(0.04), EX-02(0.00)
+[OK] TKT-05 expected=Billing/Low pred=Billing/Low | top=EX-06(0.19), EX-03(0.07), EX-05(0.07)
+[OK] TKT-06 expected=Technical/Low pred=Technical/Low | top=EX-07(0.05), EX-05(0.05), EX-01(0.00)
+[OK] TKT-07 expected=Account/Critical pred=Account/Critical | top=EX-05(0.06), EX-01(0.00), EX-02(0.00)
+[OK] TKT-08 expected=Shipping/Low pred=Shipping/Low | top=EX-08(0.21), EX-02(0.08), EX-03(0.08)
+[OK] TKT-09 expected=General/Low pred=General/Low | top=EX-01(0.11), EX-06(0.04), EX-02(0.00)
+[OK] TKT-10 expected=Technical/High pred=Technical/High | top=EX-01(0.13), EX-08(0.10), EX-07(0.08)

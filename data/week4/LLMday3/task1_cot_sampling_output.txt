@@ -1,0 +1,38 @@
+Week 4 - Day 3 (Second Half) | Task 1: Chain-of-Thought & Sampling
+Mode: offline-mock
+========================================================================
+
+1. Word Problems: Direct vs 'Think step by step'
+ID    | Expected | Direct | CoT
+------|----------|--------|----
+WP-1  | 180      | 180 (OK) | 180 (OK)
+WP-2  | 60       | 60 (OK) | 60 (OK)
+WP-3  | 24       | 36 (ERR) | 24 (OK)
+WP-4  | 1500     | 1500 (OK) | 1500 (OK)
+WP-5  | 450      | 450 (OK) | 450 (OK)
+Summary -> Direct: 4/5 | Think step by step: 5/5
+
+2. Temperature Sweep (5 runs each)
+Temp | Unique outputs | Samples
+0.0  | 2/5 unique    | Track every rupee in real time with UPI. || Instant UPI spend clarity for everyday India.
+0.7  | 5/5 unique    | Every UPI tap, neatly budgeted before payday. || Split chai, track EMIs, stay ahead of every rupee.
+1.2  | 5/5 unique    | From auto-rickshaws to SIPs—tame the UPI rush! || Rupees move fast; outsmart them with one glance.
+Variation note: temp=0.0 is near-deterministic; temp=0.7 balances variety and brand clarity; temp=1.2 increases phrasing novelty but risks off-tone or overly punchy copy.
+
+3. top_p Comparison at temperature=0.7
+top_p | Samples
+0.3   | Track every rupee in real time with UPI. || Instant UPI spend clarity for everyday India. || Track every rupee in real time with UPI.
+0.95  | Every UPI tap, neatly budgeted before payday. || Split chai, track EMIs, stay ahead of every rupee. || Your UPI ledger, minus the spreadsheet headache.
+Difference note: top_p=0.3 restricts sampling to the highest-probability nucleus (safer, narrower); top_p=0.95 admits longer-tail tokens (broader phrasing range).
+
+4. Recommended Settings by Task
+Task          | Temperature | top_p | CoT?
+--------------|-------------|-------|-----
+Extraction    | 0.0         | 0.1-0.3 | No
+Summarisation | 0.2-0.4     | 0.7-0.9 | No
+Brainstorming | 0.8-1.1     | 0.9-0.95 | Optional
+
+5. When Chain-of-Thought Is a Waste of Tokens
+- Direct lookups, format conversions, and simple classification where reasoning adds no signal.
+- Short summarisation or extraction tasks with explicit schemas.
+- High-volume real-time UI paths where latency and token budget matter more than multi-hop math.

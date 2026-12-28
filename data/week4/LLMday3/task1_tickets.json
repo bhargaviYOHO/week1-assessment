@@ -1,0 +1,62 @@
+[
+  {
+    "id": "TKT-01",
+    "text": "UPI payment failed twice on checkout, money deducted from bank, order not placed.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": "TKT-02",
+    "text": "Production API returning HTTP 500 for all customers since 3 PM.",
+    "category": "Technical",
+    "priority": "Critical"
+  },
+  {
+    "id": "TKT-03",
+    "text": "Not receiving OTP SMS to reset my registered mobile number.",
+    "category": "Account",
+    "priority": "Medium"
+  },
+  {
+    "id": "TKT-04",
+    "text": "Tracking link shows out for delivery since yesterday, package still not arrived.",
+    "category": "Shipping",
+    "priority": "Medium"
+  },
+  {
+    "id": "TKT-05",
+    "text": "Need GST invoice PDF with our company GSTIN for last month's renewal.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": "TKT-06",
+    "text": "Dashboard chart flickers on Safari when zooming into 90-day view.",
+    "category": "Technical",
+    "priority": "Low"
+  },
+  {
+    "id": "TKT-07",
+    "text": "Suspect unauthorized login from another city; want to revoke all sessions.",
+    "category": "Account",
+    "priority": "Critical"
+  },
+  {
+    "id": "TKT-08",
+    "text": "Received wrong item size in courier box; requesting exchange pickup.",
+    "category": "Shipping",
+    "priority": "Low"
+  },
+  {
+    "id": "TKT-09",
+    "text": "Do you support annual billing discounts for a 25-seat team?",
+    "category": "General",
+    "priority": "Low"
+  },
+  {
+    "id": "TKT-10",
+    "text": "Webhook deliveries are delayed by 20 minutes and retry queue is growing.",
+    "category": "Technical",
+    "priority": "High"
+  }
+]
