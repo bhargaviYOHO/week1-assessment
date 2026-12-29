@@ -1,0 +1,29 @@
+Consistency Rate (temp=0, 2 runs): 100.0%
+
+=== Python Developer Rankings ===
+Rank | File | Candidate | LLM | KW | Delta | Run1/Run2 | Consistent
+1 | resume_01.pdf | Ananya Sharma | 53 | 53.3 | -0.3 | 53/53 | True
+2 | resume_07.txt | Vikram Kulkarni | 27 | 26.7 | +0.3 | 27/27 | True
+3 | resume_08.txt | Divya Menon | 17 | 17.3 | -0.3 | 17/17 | True
+4 | resume_03.pdf | Priya Nair | 13 | 13.3 | -0.3 | 13/13 | True
+5 | resume_04.pdf | Karthik Reddy | 12 | 12.0 | +0.0 | 12/12 | True
+6 | resume_02.pdf | Rohan Verma | 0 | 0.0 | +0.0 | 0/0 | True
+7 | resume_05.pdf | Meera Iyer | 0 | 0.0 | +0.0 | 0/0 | True
+8 | scanned.pdf | N/A (Scanned/Error) | 0 | 0.0 | +0.0 | 0/0 | True
+
+=== Data Analyst Rankings ===
+Rank | File | Candidate | LLM | KW | Delta | Run1/Run2 | Consistent
+1 | resume_03.pdf | Priya Nair | 53 | 53.3 | -0.3 | 53/53 | True
+2 | resume_01.pdf | Ananya Sharma | 27 | 26.7 | +0.3 | 27/27 | True
+3 | resume_07.txt | Vikram Kulkarni | 27 | 26.7 | +0.3 | 27/27 | True
+4 | resume_02.pdf | Rohan Verma | 0 | 0.0 | +0.0 | 0/0 | True
+5 | resume_04.pdf | Karthik Reddy | 0 | 0.0 | +0.0 | 0/0 | True
+6 | resume_05.pdf | Meera Iyer | 0 | 0.0 | +0.0 | 0/0 | True
+7 | resume_08.txt | Divya Menon | 0 | 0.0 | +0.0 | 0/0 | True
+8 | scanned.pdf | N/A (Scanned/Error) | 0 | 0.0 | +0.0 | 0/0 | True
+
+=== Fairness & Human Review Note ===
+1. Automated resume scoring can penalize non-standard phrasing, career gaps, or missing buzzwords even when a candidate has equivalent capability.
+2. Historical hiring data and JD templates can encode proxy biases related to college tier, geography, or gender-coded wording.
+3. Scanned or poorly parsed resumes (such as scanned.pdf) risk automatic zero scores or false rejections if OCR is skipped.
+4. Humans must review borderline and low-scoring resumes using structured rubrics, verify skills in interviews, and treat LLM scores strictly as decision support.

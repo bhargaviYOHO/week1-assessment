@@ -1,0 +1,7 @@
+Prompt Version: v1.0.0
+Temperature: 0 | JSON Mode: True
+Total Resumes: 8
+3-Resume Manual Error Count: 0
+- resume_01.pdf: 0 errors
+- resume_07.txt: 0 errors
+- scanned.pdf: 0 errors

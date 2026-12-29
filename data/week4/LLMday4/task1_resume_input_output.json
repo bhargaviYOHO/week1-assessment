@@ -1,0 +1,58 @@
+[
+  {
+    "file_name": "resume_01.pdf",
+    "status": "ok",
+    "error": null,
+    "characters": 67,
+    "tokens": 17
+  },
+  {
+    "file_name": "resume_02.pdf",
+    "status": "ok",
+    "error": null,
+    "characters": 63,
+    "tokens": 23
+  },
+  {
+    "file_name": "resume_03.pdf",
+    "status": "ok",
+    "error": null,
+    "characters": 60,
+    "tokens": 19
+  },
+  {
+    "file_name": "resume_04.pdf",
+    "status": "ok",
+    "error": null,
+    "characters": 71,
+    "tokens": 18
+  },
+  {
+    "file_name": "resume_05.pdf",
+    "status": "ok",
+    "error": null,
+    "characters": 66,
+    "tokens": 24
+  },
+  {
+    "file_name": "resume_07.txt",
+    "status": "ok",
+    "error": null,
+    "characters": 74,
+    "tokens": 21
+  },
+  {
+    "file_name": "resume_08.txt",
+    "status": "ok",
+    "error": null,
+    "characters": 67,
+    "tokens": 19
+  },
+  {
+    "file_name": "scanned.pdf",
+    "status": "error",
+    "error": "Error - no text found (scanned file)",
+    "characters": 0,
+    "tokens": 0
+  }
+]

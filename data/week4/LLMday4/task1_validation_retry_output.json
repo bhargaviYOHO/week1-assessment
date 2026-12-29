@@ -1,0 +1,111 @@
+{
+  "results": [
+    {
+      "resume_name": "messy_resume.txt",
+      "status": "success",
+      "attempts_used": 2,
+      "data": {
+        "candidate_name": "Ramesh Rao",
+        "skills": [
+          {
+            "skill": "Python",
+            "evidence": "5 years Python & SQL",
+            "confidence": 0.95
+          },
+          {
+            "skill": "SQL",
+            "evidence": "5 years Python & SQL",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": 5.0,
+        "education": [
+          "B.Tech CSE"
+        ],
+        "strengths": [
+          "Python",
+          "SQL"
+        ],
+        "gaps": [
+          "Cloud certification missing"
+        ]
+      },
+      "error": null,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "status": "validation_error",
+          "error": "1 validation error for ResumeData\nyears_of_experience\n  Input should be less than or equal to 50 [type=less_than_equal, input_value=85, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal",
+          "tokens": {
+            "prompt_tokens": 140,
+            "completion_tokens": 68,
+            "total_tokens": 208
+          },
+          "latency_ms": 0.07,
+          "timestamp": "2026-12-29T06:52:52.594684+00:00"
+        },
+        {
+          "attempt": 2,
+          "status": "success",
+          "error": null,
+          "tokens": {
+            "prompt_tokens": 195,
+            "completion_tokens": 82,
+            "total_tokens": 277
+          },
+          "latency_ms": 0.09,
+          "timestamp": "2026-12-29T06:52:52.597093+00:00"
+        }
+      ]
+    },
+    {
+      "resume_name": "empty_resume.txt",
+      "status": "failed",
+      "attempts_used": 3,
+      "data": null,
+      "error": {
+        "code": "MAX_RETRIES_EXCEEDED",
+        "message": "Failed to validate empty_resume.txt after 3 attempts.",
+        "last_validation_error": "2 validation errors for ResumeData\nskills\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/too_short\nyears_of_experience\n  Input should be greater than or equal to 0 [type=greater_than_equal, input_value=-1, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal"
+      },
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "status": "validation_error",
+          "error": "2 validation errors for ResumeData\nskills\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/too_short\nyears_of_experience\n  Input should be greater than or equal to 0 [type=greater_than_equal, input_value=-1, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal",
+          "tokens": {
+            "prompt_tokens": 85,
+            "completion_tokens": 42,
+            "total_tokens": 127
+          },
+          "latency_ms": 0.04,
+          "timestamp": "2026-12-29T06:52:52.600909+00:00"
+        },
+        {
+          "attempt": 2,
+          "status": "validation_error",
+          "error": "2 validation errors for ResumeData\nskills\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/too_short\nyears_of_experience\n  Input should be greater than or equal to 0 [type=greater_than_equal, input_value=-1, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal",
+          "tokens": {
+            "prompt_tokens": 85,
+            "completion_tokens": 42,
+            "total_tokens": 127
+          },
+          "latency_ms": 0.03,
+          "timestamp": "2026-12-29T06:52:52.601026+00:00"
+        },
+        {
+          "attempt": 3,
+          "status": "validation_error",
+          "error": "2 validation errors for ResumeData\nskills\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/too_short\nyears_of_experience\n  Input should be greater than or equal to 0 [type=greater_than_equal, input_value=-1, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal",
+          "tokens": {
+            "prompt_tokens": 85,
+            "completion_tokens": 42,
+            "total_tokens": 127
+          },
+          "latency_ms": 0.02,
+          "timestamp": "2026-12-29T06:52:52.601105+00:00"
+        }
+      ]
+    }
+  ]
+}

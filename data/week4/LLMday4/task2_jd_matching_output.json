@@ -1,0 +1,854 @@
+{
+  "temperature": 0,
+  "runs_per_pair": 2,
+  "consistency_rate_pct": 100.0,
+  "job_descriptions": {
+    "python_developer": {
+      "role": "Python Developer",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "preferred_skills": [
+        "Redis",
+        "Kafka",
+        "Kubernetes",
+        "PostgreSQL",
+        "Linux"
+      ],
+      "min_years_experience": 2.0,
+      "summary": "Build scalable backend services, APIs, and data pipelines using Python, SQL, and Docker."
+    },
+    "data_analyst": {
+      "role": "Data Analyst",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "preferred_skills": [
+        "Statistics",
+        "A/B Testing",
+        "Tableau",
+        "ETL",
+        "Reporting"
+      ],
+      "min_years_experience": 1.0,
+      "summary": "Analyze datasets, build dashboards, and deliver actionable business insights."
+    }
+  },
+  "matching_prompt_template": "You are an AI hiring evaluator. Compare the extracted resume data against the job description.\nReturn ONLY valid JSON with keys:\n- score (integer 0-100)\n- matched_skills (list of strings)\n- missing_skills (list of strings)\n- reasoning (concise 1-2 sentence explanation grounded strictly in evidence)\n\nRules:\n- Never invent skills not present in the resume.\n- If the resume is unreadable/scanned or has no skills, return score 0, matched_skills [], missing_skills = all required_skills, and explain why.\n- Be deterministic at temperature 0.\n",
+  "rankings": {
+    "python_developer": [
+      {
+        "file_name": "resume_01.pdf",
+        "candidate_name": "Ananya Sharma",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 53,
+        "run2_score": 53,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 53,
+        "keyword_match_score": 53.3,
+        "llm_minus_keyword_delta": -0.3,
+        "matched_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "Docker"
+        ],
+        "missing_skills": [
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 4 skills (Python, FastAPI, SQL, Docker) for Python Developer; missing required: Git, REST APIs.",
+        "rank": 1
+      },
+      {
+        "file_name": "resume_07.txt",
+        "candidate_name": "Vikram Kulkarni",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 27,
+        "run2_score": 27,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 27,
+        "keyword_match_score": 26.7,
+        "llm_minus_keyword_delta": 0.3,
+        "matched_skills": [
+          "Python",
+          "SQL"
+        ],
+        "missing_skills": [
+          "FastAPI",
+          "Docker",
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 2 skills (Python, SQL) for Python Developer; missing required: FastAPI, Docker, Git, REST APIs.",
+        "rank": 2
+      },
+      {
+        "file_name": "resume_08.txt",
+        "candidate_name": "Divya Menon",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 17,
+        "run2_score": 17,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 17,
+        "keyword_match_score": 17.3,
+        "llm_minus_keyword_delta": -0.3,
+        "matched_skills": [
+          "Git",
+          "Linux"
+        ],
+        "missing_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "Docker",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 2 skills (Git, Linux) for Python Developer; missing required: Python, FastAPI, SQL, Docker, REST APIs.",
+        "rank": 3
+      },
+      {
+        "file_name": "resume_03.pdf",
+        "candidate_name": "Priya Nair",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 13,
+        "run2_score": 13,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 13,
+        "keyword_match_score": 13.3,
+        "llm_minus_keyword_delta": -0.3,
+        "matched_skills": [
+          "SQL"
+        ],
+        "missing_skills": [
+          "Python",
+          "FastAPI",
+          "Docker",
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 1 skills (SQL) for Python Developer; missing required: Python, FastAPI, Docker, Git, REST APIs.",
+        "rank": 4
+      },
+      {
+        "file_name": "resume_04.pdf",
+        "candidate_name": "Karthik Reddy",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 12,
+        "run2_score": 12,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 12,
+        "keyword_match_score": 12.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [
+          "Redis",
+          "Kafka",
+          "Kubernetes"
+        ],
+        "missing_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "Docker",
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 3 skills (Redis, Kafka, Kubernetes) for Python Developer; missing required: Python, FastAPI, SQL, Docker, Git, REST APIs.",
+        "rank": 5
+      },
+      {
+        "file_name": "resume_02.pdf",
+        "candidate_name": "Rohan Verma",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "Docker",
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 0 skills (none) for Python Developer; missing required: Python, FastAPI, SQL, Docker, Git, REST APIs.",
+        "rank": 6
+      },
+      {
+        "file_name": "resume_05.pdf",
+        "candidate_name": "Meera Iyer",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "Docker",
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Matched 0 skills (none) for Python Developer; missing required: Python, FastAPI, SQL, Docker, Git, REST APIs.",
+        "rank": 7
+      },
+      {
+        "file_name": "scanned.pdf",
+        "candidate_name": "N/A (Scanned/Error)",
+        "job_key": "python_developer",
+        "job_role": "Python Developer",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "Docker",
+          "Git",
+          "REST APIs"
+        ],
+        "reasoning": "Resume is unreadable/scanned or has no extracted skills; manual review required.",
+        "rank": 8
+      }
+    ],
+    "data_analyst": [
+      {
+        "file_name": "resume_03.pdf",
+        "candidate_name": "Priya Nair",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 53,
+        "run2_score": 53,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 53,
+        "keyword_match_score": 53.3,
+        "llm_minus_keyword_delta": -0.3,
+        "matched_skills": [
+          "SQL",
+          "Pandas",
+          "Excel",
+          "Power BI"
+        ],
+        "missing_skills": [
+          "Python",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 4 skills (SQL, Pandas, Excel, Power BI) for Data Analyst; missing required: Python, Data Visualization.",
+        "rank": 1
+      },
+      {
+        "file_name": "resume_01.pdf",
+        "candidate_name": "Ananya Sharma",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 27,
+        "run2_score": 27,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 27,
+        "keyword_match_score": 26.7,
+        "llm_minus_keyword_delta": 0.3,
+        "matched_skills": [
+          "SQL",
+          "Python"
+        ],
+        "missing_skills": [
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 2 skills (SQL, Python) for Data Analyst; missing required: Pandas, Excel, Power BI, Data Visualization.",
+        "rank": 2
+      },
+      {
+        "file_name": "resume_07.txt",
+        "candidate_name": "Vikram Kulkarni",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 27,
+        "run2_score": 27,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 27,
+        "keyword_match_score": 26.7,
+        "llm_minus_keyword_delta": 0.3,
+        "matched_skills": [
+          "SQL",
+          "Python"
+        ],
+        "missing_skills": [
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 2 skills (SQL, Python) for Data Analyst; missing required: Pandas, Excel, Power BI, Data Visualization.",
+        "rank": 3
+      },
+      {
+        "file_name": "resume_02.pdf",
+        "candidate_name": "Rohan Verma",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+        "rank": 4
+      },
+      {
+        "file_name": "resume_04.pdf",
+        "candidate_name": "Karthik Reddy",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+        "rank": 5
+      },
+      {
+        "file_name": "resume_05.pdf",
+        "candidate_name": "Meera Iyer",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+        "rank": 6
+      },
+      {
+        "file_name": "resume_08.txt",
+        "candidate_name": "Divya Menon",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+        "rank": 7
+      },
+      {
+        "file_name": "scanned.pdf",
+        "candidate_name": "N/A (Scanned/Error)",
+        "job_key": "data_analyst",
+        "job_role": "Data Analyst",
+        "run1_score": 0,
+        "run2_score": 0,
+        "score_delta_runs": 0,
+        "consistent_at_temp_0": true,
+        "llm_score": 0,
+        "keyword_match_score": 0.0,
+        "llm_minus_keyword_delta": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Excel",
+          "Power BI",
+          "Data Visualization"
+        ],
+        "reasoning": "Resume is unreadable/scanned or has no extracted skills; manual review required.",
+        "rank": 8
+      }
+    ]
+  },
+  "evaluations": [
+    {
+      "file_name": "resume_01.pdf",
+      "candidate_name": "Ananya Sharma",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 53,
+      "run2_score": 53,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 53,
+      "keyword_match_score": 53.3,
+      "llm_minus_keyword_delta": -0.3,
+      "matched_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker"
+      ],
+      "missing_skills": [
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 4 skills (Python, FastAPI, SQL, Docker) for Python Developer; missing required: Git, REST APIs.",
+      "rank": 1
+    },
+    {
+      "file_name": "resume_01.pdf",
+      "candidate_name": "Ananya Sharma",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 27,
+      "run2_score": 27,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 27,
+      "keyword_match_score": 26.7,
+      "llm_minus_keyword_delta": 0.3,
+      "matched_skills": [
+        "SQL",
+        "Python"
+      ],
+      "missing_skills": [
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 2 skills (SQL, Python) for Data Analyst; missing required: Pandas, Excel, Power BI, Data Visualization.",
+      "rank": 2
+    },
+    {
+      "file_name": "resume_02.pdf",
+      "candidate_name": "Rohan Verma",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 0 skills (none) for Python Developer; missing required: Python, FastAPI, SQL, Docker, Git, REST APIs.",
+      "rank": 6
+    },
+    {
+      "file_name": "resume_02.pdf",
+      "candidate_name": "Rohan Verma",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+      "rank": 4
+    },
+    {
+      "file_name": "resume_03.pdf",
+      "candidate_name": "Priya Nair",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 13,
+      "run2_score": 13,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 13,
+      "keyword_match_score": 13.3,
+      "llm_minus_keyword_delta": -0.3,
+      "matched_skills": [
+        "SQL"
+      ],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 1 skills (SQL) for Python Developer; missing required: Python, FastAPI, Docker, Git, REST APIs.",
+      "rank": 4
+    },
+    {
+      "file_name": "resume_03.pdf",
+      "candidate_name": "Priya Nair",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 53,
+      "run2_score": 53,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 53,
+      "keyword_match_score": 53.3,
+      "llm_minus_keyword_delta": -0.3,
+      "matched_skills": [
+        "SQL",
+        "Pandas",
+        "Excel",
+        "Power BI"
+      ],
+      "missing_skills": [
+        "Python",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 4 skills (SQL, Pandas, Excel, Power BI) for Data Analyst; missing required: Python, Data Visualization.",
+      "rank": 1
+    },
+    {
+      "file_name": "resume_04.pdf",
+      "candidate_name": "Karthik Reddy",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 12,
+      "run2_score": 12,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 12,
+      "keyword_match_score": 12.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [
+        "Redis",
+        "Kafka",
+        "Kubernetes"
+      ],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 3 skills (Redis, Kafka, Kubernetes) for Python Developer; missing required: Python, FastAPI, SQL, Docker, Git, REST APIs.",
+      "rank": 5
+    },
+    {
+      "file_name": "resume_04.pdf",
+      "candidate_name": "Karthik Reddy",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+      "rank": 5
+    },
+    {
+      "file_name": "resume_05.pdf",
+      "candidate_name": "Meera Iyer",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 0 skills (none) for Python Developer; missing required: Python, FastAPI, SQL, Docker, Git, REST APIs.",
+      "rank": 7
+    },
+    {
+      "file_name": "resume_05.pdf",
+      "candidate_name": "Meera Iyer",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+      "rank": 6
+    },
+    {
+      "file_name": "resume_07.txt",
+      "candidate_name": "Vikram Kulkarni",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 27,
+      "run2_score": 27,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 27,
+      "keyword_match_score": 26.7,
+      "llm_minus_keyword_delta": 0.3,
+      "matched_skills": [
+        "Python",
+        "SQL"
+      ],
+      "missing_skills": [
+        "FastAPI",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 2 skills (Python, SQL) for Python Developer; missing required: FastAPI, Docker, Git, REST APIs.",
+      "rank": 2
+    },
+    {
+      "file_name": "resume_07.txt",
+      "candidate_name": "Vikram Kulkarni",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 27,
+      "run2_score": 27,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 27,
+      "keyword_match_score": 26.7,
+      "llm_minus_keyword_delta": 0.3,
+      "matched_skills": [
+        "SQL",
+        "Python"
+      ],
+      "missing_skills": [
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 2 skills (SQL, Python) for Data Analyst; missing required: Pandas, Excel, Power BI, Data Visualization.",
+      "rank": 3
+    },
+    {
+      "file_name": "resume_08.txt",
+      "candidate_name": "Divya Menon",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 17,
+      "run2_score": 17,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 17,
+      "keyword_match_score": 17.3,
+      "llm_minus_keyword_delta": -0.3,
+      "matched_skills": [
+        "Git",
+        "Linux"
+      ],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "REST APIs"
+      ],
+      "reasoning": "Matched 2 skills (Git, Linux) for Python Developer; missing required: Python, FastAPI, SQL, Docker, REST APIs.",
+      "rank": 3
+    },
+    {
+      "file_name": "resume_08.txt",
+      "candidate_name": "Divya Menon",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Matched 0 skills (none) for Data Analyst; missing required: SQL, Python, Pandas, Excel, Power BI, Data Visualization.",
+      "rank": 7
+    },
+    {
+      "file_name": "scanned.pdf",
+      "candidate_name": "N/A (Scanned/Error)",
+      "job_key": "python_developer",
+      "job_role": "Python Developer",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "Git",
+        "REST APIs"
+      ],
+      "reasoning": "Resume is unreadable/scanned or has no extracted skills; manual review required.",
+      "rank": 8
+    },
+    {
+      "file_name": "scanned.pdf",
+      "candidate_name": "N/A (Scanned/Error)",
+      "job_key": "data_analyst",
+      "job_role": "Data Analyst",
+      "run1_score": 0,
+      "run2_score": 0,
+      "score_delta_runs": 0,
+      "consistent_at_temp_0": true,
+      "llm_score": 0,
+      "keyword_match_score": 0.0,
+      "llm_minus_keyword_delta": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Power BI",
+        "Data Visualization"
+      ],
+      "reasoning": "Resume is unreadable/scanned or has no extracted skills; manual review required.",
+      "rank": 8
+    }
+  ],
+  "fairness_note": [
+    "1. Automated resume scoring can penalize non-standard phrasing, career gaps, or missing buzzwords even when a candidate has equivalent capability.",
+    "2. Historical hiring data and JD templates can encode proxy biases related to college tier, geography, or gender-coded wording.",
+    "3. Scanned or poorly parsed resumes (such as scanned.pdf) risk automatic zero scores or false rejections if OCR is skipped.",
+    "4. Humans must review borderline and low-scoring resumes using structured rubrics, verify skills in interviews, and treat LLM scores strictly as decision support."
+  ]
+}

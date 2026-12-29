@@ -1,0 +1,8 @@
+resume_01.pdf: 67 characters, 17 tokens
+resume_02.pdf: 63 characters, 23 tokens
+resume_03.pdf: 60 characters, 19 tokens
+resume_04.pdf: 71 characters, 18 tokens
+resume_05.pdf: 66 characters, 24 tokens
+resume_07.txt: 74 characters, 21 tokens
+resume_08.txt: 67 characters, 19 tokens
+scanned.pdf: Error - no text found (scanned file)

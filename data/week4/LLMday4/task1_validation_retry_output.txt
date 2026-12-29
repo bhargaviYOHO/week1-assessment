@@ -1,0 +1,12 @@
+=== messy_resume.txt -> SUCCESS (attempts=2) ===
+  Attempt 1: validation_error | tokens=208 (in=140, out=68)
+    error: 1 validation error for ResumeData
+  Attempt 2: success | tokens=277 (in=195, out=82)
+=== empty_resume.txt -> FAILED (attempts=3) ===
+  Attempt 1: validation_error | tokens=127 (in=85, out=42)
+    error: 2 validation errors for ResumeData
+  Attempt 2: validation_error | tokens=127 (in=85, out=42)
+    error: 2 validation errors for ResumeData
+  Attempt 3: validation_error | tokens=127 (in=85, out=42)
+    error: 2 validation errors for ResumeData
+  FAILURE OBJECT: {"code": "MAX_RETRIES_EXCEEDED", "message": "Failed to validate empty_resume.txt after 3 attempts.", "last_validation_error": "2 validation errors for ResumeData\nskills\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/too_short\nyears_of_experience\n  Input should be greater than or equal to 0 [type=greater_than_equal, input_value=-1, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal"}

@@ -1,0 +1,17 @@
+job_role,file_name,candidate_name,llm_score,keyword_score,delta_llm_minus_kw,abs_delta,alignment,kw_matched_count,kw_missing_req_count
+Python Developer,resume_01.pdf,Ananya Sharma,53.0,53.3,-0.3,0.3,aligned,4,2
+Data Analyst,resume_01.pdf,Ananya Sharma,27.0,26.7,0.3,0.3,aligned,2,4
+Python Developer,resume_02.pdf,Rohan Verma,0.0,0.0,0.0,0.0,aligned,0,6
+Data Analyst,resume_02.pdf,Rohan Verma,0.0,0.0,0.0,0.0,aligned,0,6
+Python Developer,resume_03.pdf,Priya Nair,13.0,13.3,-0.3,0.3,aligned,1,5
+Data Analyst,resume_03.pdf,Priya Nair,53.0,53.3,-0.3,0.3,aligned,4,2
+Python Developer,resume_04.pdf,Karthik Reddy,12.0,12.0,0.0,0.0,aligned,3,6
+Data Analyst,resume_04.pdf,Karthik Reddy,0.0,0.0,0.0,0.0,aligned,0,6
+Python Developer,resume_05.pdf,Meera Iyer,0.0,0.0,0.0,0.0,aligned,0,6
+Data Analyst,resume_05.pdf,Meera Iyer,0.0,0.0,0.0,0.0,aligned,0,6
+Python Developer,resume_07.txt,Vikram Kulkarni,27.0,26.7,0.3,0.3,aligned,2,4
+Data Analyst,resume_07.txt,Vikram Kulkarni,27.0,26.7,0.3,0.3,aligned,2,4
+Python Developer,resume_08.txt,Divya Menon,17.0,17.3,-0.3,0.3,aligned,2,5
+Data Analyst,resume_08.txt,Divya Menon,0.0,0.0,0.0,0.0,aligned,0,6
+Python Developer,scanned.pdf,N/A (Scanned/Error),0.0,0.0,0.0,0.0,aligned,0,6
+Data Analyst,scanned.pdf,N/A (Scanned/Error),0.0,0.0,0.0,0.0,aligned,0,6

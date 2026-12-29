@@ -1,0 +1,422 @@
+{
+  "prompt_version": "v1.0.0",
+  "temperature": 0,
+  "json_mode": true,
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "candidate_name",
+      "skills",
+      "years_of_experience",
+      "education",
+      "strengths",
+      "gaps"
+    ],
+    "properties": {
+      "candidate_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "skills": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "skill",
+            "evidence_quote",
+            "confidence"
+          ],
+          "properties": {
+            "skill": {
+              "type": "string"
+            },
+            "evidence_quote": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          }
+        }
+      },
+      "years_of_experience": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "education": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "strengths": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "gaps": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "system_prompt": "Role:\nYou are a strict AI Resume Extraction Engine for technical hiring.\n\nTask:\nExtract structured candidate information from the provided resume text into JSON matching the required schema.\n\nOutput format:\nReturn ONLY valid JSON (no markdown fences, no commentary) with keys:\n- candidate_name (string | null)\n- skills (array of objects: {skill, evidence_quote, confidence})\n- years_of_experience (number | null)\n- education (array of strings)\n- strengths (array of strings)\n- gaps (array of strings)\n\nConstraints:\n- Never invent or extrapolate facts.\n- Use null when a scalar field is missing or unstated.\n- Use [] when a list field has no supported entries.\n- For every skill, evidence_quote must be an exact substring from the resume text (or null if unavailable).\n- If the resume text is empty or indicates a scanned/unreadable file, return null for candidate_name and years_of_experience, and [] for all arrays.",
+  "results": [
+    {
+      "file_name": "resume_01.pdf",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Ananya Sharma",
+        "skills": [
+          {
+            "skill": "Python",
+            "evidence": "Python Developer",
+            "confidence": 0.9
+          },
+          {
+            "skill": "FastAPI",
+            "evidence": "Skills: Python, FastAPI, SQL, Docker",
+            "confidence": 0.9
+          },
+          {
+            "skill": "SQL",
+            "evidence": "Skills: Python, FastAPI, SQL, Docker",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Docker",
+            "evidence": "Skills: Python, FastAPI, SQL, Docker",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Python Developer"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "resume_02.pdf",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Rohan Verma",
+        "skills": [
+          {
+            "skill": "PyTorch",
+            "evidence": "Skills: PyTorch, Scikit-Learn, NLP, AWS",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Scikit-Learn",
+            "evidence": "Skills: PyTorch, Scikit-Learn, NLP, AWS",
+            "confidence": 0.9
+          },
+          {
+            "skill": "NLP",
+            "evidence": "Skills: PyTorch, Scikit-Learn, NLP, AWS",
+            "confidence": 0.9
+          },
+          {
+            "skill": "AWS",
+            "evidence": "Skills: PyTorch, Scikit-Learn, NLP, AWS",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "ML Engineer"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "resume_03.pdf",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Priya Nair",
+        "skills": [
+          {
+            "skill": "SQL",
+            "evidence": "Skills: SQL, Pandas, Power BI, Excel",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Pandas",
+            "evidence": "Skills: SQL, Pandas, Power BI, Excel",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Power BI",
+            "evidence": "Skills: SQL, Pandas, Power BI, Excel",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Excel",
+            "evidence": "Skills: SQL, Pandas, Power BI, Excel",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Data Analyst"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "resume_04.pdf",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Karthik Reddy",
+        "skills": [
+          {
+            "skill": "Django",
+            "evidence": "Skills: Django, Redis, Kafka, Kubernetes",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Redis",
+            "evidence": "Skills: Django, Redis, Kafka, Kubernetes",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Kafka",
+            "evidence": "Skills: Django, Redis, Kafka, Kubernetes",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Kubernetes",
+            "evidence": "Skills: Django, Redis, Kafka, Kubernetes",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Backend Engineer"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "resume_05.pdf",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Meera Iyer",
+        "skills": [
+          {
+            "skill": "LLMs",
+            "evidence": "Skills: LLMs, RAG, LangChain, Vector DBs",
+            "confidence": 0.9
+          },
+          {
+            "skill": "RAG",
+            "evidence": "Skills: LLMs, RAG, LangChain, Vector DBs",
+            "confidence": 0.9
+          },
+          {
+            "skill": "LangChain",
+            "evidence": "Skills: LLMs, RAG, LangChain, Vector DBs",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Vector DBs",
+            "evidence": "Skills: LLMs, RAG, LangChain, Vector DBs",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "GenAI Engineer"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "resume_07.txt",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Vikram Kulkarni",
+        "skills": [
+          {
+            "skill": "Python",
+            "evidence": "Skills: Python, TensorFlow, SQL",
+            "confidence": 0.9
+          },
+          {
+            "skill": "SQL",
+            "evidence": "Skills: Python, TensorFlow, SQL",
+            "confidence": 0.9
+          },
+          {
+            "skill": "TensorFlow",
+            "evidence": "Skills: Python, TensorFlow, SQL",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Role: Data Scientist"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "resume_08.txt",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "offline-heuristic",
+      "error": null,
+      "extraction": {
+        "candidate_name": "Divya Menon",
+        "skills": [
+          {
+            "skill": "Flask",
+            "evidence": "Skills: Flask, Git, Linux",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Git",
+            "evidence": "Skills: Flask, Git, Linux",
+            "confidence": 0.9
+          },
+          {
+            "skill": "Linux",
+            "evidence": "Skills: Flask, Git, Linux",
+            "confidence": 0.9
+          }
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Role: Software Engineer"
+        ],
+        "gaps": [
+          "years_of_experience not stated",
+          "education not stated"
+        ]
+      }
+    },
+    {
+      "file_name": "scanned.pdf",
+      "prompt_version": "v1.0.0",
+      "temperature": 0,
+      "mode": "error_handled",
+      "error": "Error - no text found (scanned file)",
+      "extraction": {
+        "candidate_name": null,
+        "skills": [],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [],
+        "gaps": [
+          "Error - no text found (scanned file)"
+        ]
+      }
+    }
+  ],
+  "manual_verification_3_resumes": {
+    "checked_files": [
+      "resume_01.pdf",
+      "resume_07.txt",
+      "scanned.pdf"
+    ],
+    "total_errors": 0,
+    "details": [
+      {
+        "file_name": "resume_01.pdf",
+        "errors_found": 0
+      },
+      {
+        "file_name": "resume_07.txt",
+        "errors_found": 0
+      },
+      {
+        "file_name": "scanned.pdf",
+        "errors_found": 0
+      }
+    ]
+  },
+  "bonus_skill_schema": {
+    "type": "object",
+    "required": [
+      "skill",
+      "evidence",
+      "confidence"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "skill": {
+        "type": "string"
+      },
+      "evidence": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Exact sentence or line from the resume supporting this skill."
+      },
+      "confidence": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1.0
+      }
+    }
+  }
+}

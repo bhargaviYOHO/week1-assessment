@@ -1,0 +1,3 @@
+Name: Vikram Kulkarni
+Role: Data Scientist
+Skills: Python, TensorFlow, SQL
