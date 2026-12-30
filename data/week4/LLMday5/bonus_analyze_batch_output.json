@@ -1,0 +1,46 @@
+{
+  "request_id": "6085e174",
+  "concurrency_limit": 2,
+  "total_resumes": 3,
+  "succeeded": 0,
+  "failed": 3,
+  "total_estimated_cost_usd": 0.0,
+  "results": [
+    {
+      "index": 0,
+      "candidate_name": "Ananya Rao",
+      "status": "failed_503",
+      "score": null,
+      "matched_skills": [],
+      "missing_skills": [],
+      "reasoning": "GEMINI_API_KEY is missing or invalid in .env.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "index": 1,
+      "candidate_name": "Karthik Nair",
+      "status": "failed_503",
+      "score": null,
+      "matched_skills": [],
+      "missing_skills": [],
+      "reasoning": "GEMINI_API_KEY is missing or invalid in .env.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "index": 2,
+      "candidate_name": "Oversized Candidate",
+      "status": "rejected_413",
+      "score": null,
+      "matched_skills": [],
+      "missing_skills": [],
+      "reasoning": "Resume exceeds maximum token limit (4000 tokens).",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "failure_case": "Missing/invalid API key",
+    "status_code": 503,
+    "response": "{\"detail\":\"GEMINI_API_KEY is missing or invalid in .env.\"}"
+  },
+  {
+    "failure_case": "Missing resume_text and resume_file",
+    "status_code": 400,
+    "response": "{\"detail\":\"Provide either resume_file or resume_text.\"}"
+  },
+  {
+    "failure_case": "Unsupported file extension",
+    "status_code": 415,
+    "response": "{\"detail\":\"Unsupported file type '.exe'. Allowed: ['.docx', '.md', '.pdf', '.txt'].\"}"
+  },
+  {
+    "failure_case": "Resume exceeds token limit",
+    "status_code": 413,
+    "response": "{\"detail\":\"Resume exceeds maximum token limit (4000 tokens).\"}"
+  },
+  {
+    "failure_case": "LLM error / timeout / retry exhausted",
+    "status_code": 502,
+    "response": "{\"detail\":\"LLM service failed after 2 attempts: ClientError.\"}"
+  }
+]

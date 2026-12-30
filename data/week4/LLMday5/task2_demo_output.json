@@ -1,0 +1,37 @@
+{
+  "demo_duration_minutes": 5,
+  "step_1_resume_upload_success": {
+    "status_code": 200,
+    "response": {
+      "request_id": "fe3fbc12",
+      "candidate_name": "Unknown",
+      "score": 87,
+      "matched_skills": [
+        "python",
+        "fastapi",
+        "postgresql",
+        "docker"
+      ],
+      "missing_skills": [
+        "kubernetes"
+      ],
+      "reasoning": "Strong backend match with FastAPI, PostgreSQL, and Docker; Kubernetes not listed.",
+      "usage": {
+        "input_tokens": 140,
+        "output_tokens": 75,
+        "total_tokens": 215
+      },
+      "estimated_cost_usd": 0.000229
+    }
+  },
+  "step_2_failure_case_wrong_type": {
+    "status_code": 415,
+    "response": {
+      "detail": "Unsupported file type '.exe'. Allowed: ['.docx', '.md', '.pdf', '.txt']."
+    }
+  },
+  "prepared_answers": {
+    "can_it_be_wrong": "Yes. Verify matched/missing skills and reasoning against the resume.",
+    "how_do_you_stop_bias": "Rubric-based JD prompts, golden-set checks, and human-in-the-loop review."
+  }
+}

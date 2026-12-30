@@ -1,0 +1,37 @@
+{
+  "challenge": "Week 4 Day 5 - Bonus Challenge: Short Screen Demo Video",
+  "recorded_at": "2026-12-30T14:45:55.568995",
+  "duration_seconds": 90,
+  "fps": 15,
+  "recorded": true,
+  "method": "snipping_tool",
+  "video_file": "bonus_demo_video.mp4",
+  "fallback_recorders": [
+    "Win + Alt + R (Xbox Game Bar)",
+    "OBS Studio",
+    "Loom"
+  ],
+  "cue_sheet": [
+    {
+      "t_sec": 0,
+      "action": "Walk through README.md architecture, setup, and .env.example"
+    },
+    {
+      "t_sec": 20,
+      "action": "Show task2_demo_output.json success score, skills, and reasoning"
+    },
+    {
+      "t_sec": 45,
+      "action": "Show step_2_failure_case_wrong_type (415 Unsupported file type)"
+    },
+    {
+      "t_sec": 65,
+      "action": "Show pytest + coverage results in terminal"
+    },
+    {
+      "t_sec": 80,
+      "action": "Answer 'Can it be wrong?' and 'How do you stop bias?'"
+    }
+  ],
+  "notes": "ffmpeg not found in PATH; use Xbox Game Bar (Win+Alt+R) or OBS."
+}
