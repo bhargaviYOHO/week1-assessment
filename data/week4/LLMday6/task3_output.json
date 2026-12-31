@@ -207,7 +207,7 @@
       "sequence": "customer support tickets are routed to the sales team."
     },
     "text_generation_gpt2": {
-      "generated_text": "To resolve a duplicate charge in billing, first use the same billing account we used for your purchase. Then, follow the steps in the Customer Care"
+      "generated_text": "To resolve a duplicate charge in billing, first require a change in the billing address, then change the billing address to your billing address.\n\n"
     }
   },
   "explanation_6_lines": [
