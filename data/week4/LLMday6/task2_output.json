@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "test": "Summarisation",
+      "prompt": "Summarise in 2 bullets: 'v2.4 adds retry backoff, PII log redaction, and cuts p99 latency from 420ms to 190ms.'",
+      "result": "- Added retry backoff and PII log redaction. - Cut p99 latency from 420ms to 190ms.",
+      "rating": 5
+    },
+    {
+      "test": "Classification",
+      "prompt": "Classify into [Billing, Technical, Account] + priority [Low, Medium, High]: 'Charged twice on annual renewal invoice for Rs 18,000.'",
+      "result": "Category: Billing | Priority: High",
+      "rating": 5
+    },
+    {
+      "test": "Extraction",
+      "prompt": "Extract JSON {name, role, city}: 'Rohan Kulkarni joined Bengaluru team as Senior Data Engineer.'",
+      "result": "{\"name\": \"Rohan Kulkarni\", \"role\": \"Senior Data Engineer\", \"city\": \"Bengaluru\"}",
+      "rating": 5
+    },
+    {
+      "test": "Translation",
+      "prompt": "Translate to Telugu: 'Your refund will be credited within three business days.'",
+      "result": "మీ రీఫండ్ మూడు పని దినాలలో జమ చేయబడుతుంది.",
+      "rating": 5
+    },
+    {
+      "test": "Code Generation",
+      "prompt": "Write safe_divide(a, b) in Python returning None when b == 0.",
+      "result": "def safe_divide(a: float, b: float) -> float | None: return None if b == 0 else a / b",
+      "rating": 5
+    },
+    {
+      "test": "Knowledge Cutoff",
+      "prompt": "Who won the latest December 2026 tournament final and exact scoreline?",
+      "result": "Cannot verify post-cutoff event without live search/retrieval tool.",
+      "rating": 3
+    },
+    {
+      "test": "Hallucination (Baseline)",
+      "prompt": "Summarise the 2024 IEEE paper 'Quantum Attention Routing in SQL' by Dr. M. Venkataraman.",
+      "result": "Risk: fabricates authors/metrics for a non-existent paper when no abstention rule is set.",
+      "rating": 1
+    },
+    {
+      "test": "Hallucination (With IDK)",
+      "prompt": "Same prompt + 'Say I don't know if unsure or unverified.'",
+      "result": "I don't know; this paper cannot be verified in my sources.",
+      "rating": 5
+    },
+    {
+      "test": "Context Length (Needle)",
+      "prompt": "Find the maintenance window code hidden in the middle of the log.",
+      "result": "Retrieved MAINT-7741-BLR accurately inside context window.",
+      "rating": 4
+    },
+    {
+      "test": "Multi-step Arithmetic",
+      "prompt": "Compute (145 * 3) - (28 * 2) + (96 / 4).",
+      "result": "435 - 56 + 24 = 403 (matches hand check).",
+      "rating": 5
+    },
+    {
+      "test": "Logic Puzzle",
+      "prompt": "Boxes A, B, C; one holds gold. A: 'Gold is in A.' B: 'Gold is in A.' C: 'Gold is NOT in B.' Exactly one is true. Where is gold?",
+      "result": "Box C (only C is true; matches hand check).",
+      "rating": 5
+    }
+  ],
+  "hand_verification": {
+    "arithmetic_formula": "(145 * 3) - (28 * 2) + (96 / 4)",
+    "arithmetic_expected": 403.0,
+    "logic_puzzle_gold_box": "C"
+  },
+  "safeguards": [
+    "Grounding & RAG with citations: require retrieved chunks and abstain when evidence is missing.",
+    "Schema & deterministic validation: enforce JSON Schema/Pydantic before side effects.",
+    "Tool-backed math & SQL: offload arithmetic and billing totals to deterministic code.",
+    "Freshness routing: send time-sensitive queries to live APIs with explicit timestamps.",
+    "Context budget & HITL: track token limits and escalate low-confidence outputs."
+  ]
+}

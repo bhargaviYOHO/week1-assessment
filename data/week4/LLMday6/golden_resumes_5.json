@@ -1,0 +1,68 @@
+[
+  {
+    "id": "RES-01",
+    "text": "Ananya Rao is a data engineer with 5 years of experience in Python, SQL, Spark, and Airflow.",
+    "expected": {
+      "name": "Ananya Rao",
+      "skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "Airflow"
+      ],
+      "years_experience": 5
+    }
+  },
+  {
+    "id": "RES-02",
+    "text": "Karthik Nair has 3 years of backend work using FastAPI, PostgreSQL, and Docker.",
+    "expected": {
+      "name": "Karthik Nair",
+      "skills": [
+        "FastAPI",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": "RES-03",
+    "text": "Meera Krishnan, 7 years in ML platforms, skilled in PyTorch, Kubernetes, and Terraform.",
+    "expected": {
+      "name": "Meera Krishnan",
+      "skills": [
+        "PyTorch",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "years_experience": 7
+    }
+  },
+  {
+    "id": "RES-04",
+    "text": "Siddharth Verma brings 2 years of analytics experience covering Excel, Tableau, and BigQuery.",
+    "expected": {
+      "name": "Siddharth Verma",
+      "skills": [
+        "Excel",
+        "Tableau",
+        "BigQuery"
+      ],
+      "years_experience": 2
+    }
+  },
+  {
+    "id": "RES-05",
+    "text": "Divya Menon has 6 years building LLM applications with LangChain, Python, and Redis.",
+    "expected": {
+      "name": "Divya Menon",
+      "skills": [
+        "LangChain",
+        "Python",
+        "Redis"
+      ],
+      "years_experience": 6
+    }
+  }
+]

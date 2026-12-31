@@ -1,0 +1,7 @@
+﻿Role: Support Triage Specialist.
+Task: Classify the ticket into category [Billing, Technical, Account] and priority [Low, Medium, High].
+Examples:
+- 'Invoice charged twice' -> {{"category": "Billing", "priority": "High"}}
+- 'API 502 outage' -> {{"category": "Technical", "priority": "High"}}
+- 'Add team member' -> {{"category": "Account", "priority": "Low"}}
+Ticket: {ticket}

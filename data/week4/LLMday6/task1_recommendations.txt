@@ -1,0 +1,5 @@
+﻿1. Public customer-support bot: GPT or Gemini (managed API) for low latency, strong instruction following, and zero GPU ops overhead.
+2. Private on-premise tool: Llama (open weights) so sensitive tickets and internal records stay inside your VPC/on-prem perimeter.
+3. Trade-off: Managed APIs simplify upgrades and scaling, while self-hosted Llama trades upfront GPU/infra cost for compliance.
+4. Context windows: All 5 sample texts fit inside 8k and 128k windows, though long histories need RAG or truncation.
+5. Re-run estimate_cost with exact quoted per-1M rates and INR conversion before budgeting.
