@@ -1,0 +1,92 @@
+{
+  "encoding": "cl100k_base",
+  "models": [
+    {
+      "family": "GPT",
+      "owner": "OpenAI",
+      "weights": "Closed",
+      "context_window_tokens": 128000,
+      "strengths": "General reasoning, coding, tool use, instruction following",
+      "source_url": "https://platform.openai.com/docs/models"
+    },
+    {
+      "family": "Claude",
+      "owner": "Anthropic",
+      "weights": "Closed",
+      "context_window_tokens": 200000,
+      "strengths": "Long-context synthesis, nuanced writing, careful instruction adherence",
+      "source_url": "https://docs.anthropic.com/en/docs/about-claude/models"
+    },
+    {
+      "family": "Llama",
+      "owner": "Meta",
+      "weights": "Open weights",
+      "context_window_tokens": 128000,
+      "strengths": "Self-hosting, fine-tuning, data privacy on VPC/on-prem hardware",
+      "source_url": "https://www.llama.com/docs/overview"
+    },
+    {
+      "family": "Gemini",
+      "owner": "Google",
+      "weights": "Closed (Gemma is open)",
+      "context_window_tokens": 1000000,
+      "strengths": "Native multimodality, very large context windows, Google ecosystem",
+      "source_url": "https://ai.google.dev/gemini-api/docs/models"
+    }
+  ],
+  "token_counts": [
+    {
+      "text_type": "sentence",
+      "words": 10,
+      "tokens": 12,
+      "words_per_token": 0.833,
+      "fits_8k": true,
+      "fits_128k": true
+    },
+    {
+      "text_type": "paragraph",
+      "words": 32,
+      "tokens": 38,
+      "words_per_token": 0.842,
+      "fits_8k": true,
+      "fits_128k": true
+    },
+    {
+      "text_type": "page",
+      "words": 395,
+      "tokens": 481,
+      "words_per_token": 0.821,
+      "fits_8k": true,
+      "fits_128k": true
+    },
+    {
+      "text_type": "json",
+      "words": 21,
+      "tokens": 68,
+      "words_per_token": 0.309,
+      "fits_8k": true,
+      "fits_128k": true
+    },
+    {
+      "text_type": "tamil_sentence",
+      "words": 6,
+      "tokens": 75,
+      "words_per_token": 0.08,
+      "fits_8k": true,
+      "fits_128k": true
+    }
+  ],
+  "monthly_usage": {
+    "chats_per_day": 1000,
+    "days": 30,
+    "input_tokens_per_chat": 1500,
+    "output_tokens_per_chat": 400,
+    "total_input_tokens": 45000000,
+    "total_output_tokens": 12000000,
+    "assumptions_usd_per_1m": {
+      "price_in": 2.5,
+      "price_out": 10.0
+    },
+    "estimated_monthly_cost_usd": 232.5
+  }
+}

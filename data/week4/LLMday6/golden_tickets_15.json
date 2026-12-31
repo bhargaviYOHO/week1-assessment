@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TCK-01",
+    "text": "Charged twice on my annual renewal invoice.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": "TCK-02",
+    "text": "Need GST invoice copy for Q3 payment.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": "TCK-03",
+    "text": "Refund for cancelled add-on is pending 10 days.",
+    "category": "Billing",
+    "priority": "Medium"
+  },
+  {
+    "id": "TCK-04",
+    "text": "Credit card declined during plan upgrade.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": "TCK-05",
+    "text": "Want to switch from monthly to annual billing.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": "TCK-06",
+    "text": "Production API returning 502 errors for all users.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": "TCK-07",
+    "text": "Webhook retries are delayed by 15 minutes.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": "TCK-08",
+    "text": "Typo in help center tooltip on settings page.",
+    "category": "Technical",
+    "priority": "Low"
+  },
+  {
+    "id": "TCK-09",
+    "text": "Database connection pool exhausted under load.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": "TCK-10",
+    "text": "CSV export fails when file exceeds 50k rows.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": "TCK-11",
+    "text": "Account locked after suspicious login attempt.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": "TCK-12",
+    "text": "Unable to receive 2FA SMS code on new number.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": "TCK-13",
+    "text": "Need to add two junior analysts to workspace.",
+    "category": "Account",
+    "priority": "Low"
+  },
+  {
+    "id": "TCK-14",
+    "text": "Transfer workspace ownership to new admin.",
+    "category": "Account",
+    "priority": "Medium"
+  },
+  {
+    "id": "TCK-15",
+    "text": "Update registered company legal name.",
+    "category": "Account",
+    "priority": "Low"
+  }
+]

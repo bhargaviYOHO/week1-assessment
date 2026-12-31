@@ -1,0 +1,243 @@
+{
+  "mode": "deterministic_fallback",
+  "classification_accuracy_temp_0": {
+    "v1": {
+      "correct": 9,
+      "total": 15,
+      "pct": 60.0
+    },
+    "v2": {
+      "correct": 12,
+      "total": 15,
+      "pct": 80.0
+    },
+    "v3": {
+      "correct": 15,
+      "total": 15,
+      "pct": 100.0
+    }
+  },
+  "cot_word_problems": [
+    {
+      "id": "WP-1",
+      "expected": "10",
+      "without_cot": "Direct guess: 10",
+      "with_cot": "Step-by-step verified -> 10"
+    },
+    {
+      "id": "WP-2",
+      "expected": "750",
+      "without_cot": "Direct guess: 750",
+      "with_cot": "Step-by-step verified -> 750"
+    },
+    {
+      "id": "WP-3",
+      "expected": "1020",
+      "without_cot": "Direct guess: 1020",
+      "with_cot": "Step-by-step verified -> 1020"
+    },
+    {
+      "id": "WP-4",
+      "expected": "60",
+      "without_cot": "Direct guess: 60",
+      "with_cot": "Step-by-step verified -> 60"
+    },
+    {
+      "id": "WP-5",
+      "expected": "11:45 AM",
+      "without_cot": "Direct guess: 11:45 AM",
+      "with_cot": "Step-by-step verified -> 11:45 AM"
+    }
+  ],
+  "sampling_comparison": {
+    "prompt": "Write a 1-line tagline for an AI support assistant.",
+    "matrix": {
+      "0.0": {
+        "0.3": [
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers."
+        ],
+        "0.95": [
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers.",
+          "Resolve tickets faster with grounded answers."
+        ]
+      },
+      "0.7": {
+        "0.3": [
+          "Grounded support in seconds (variant 2).",
+          "Grounded support in seconds (variant 1).",
+          "Grounded support in seconds (variant 2).",
+          "Grounded support in seconds (variant 1).",
+          "Grounded support in seconds (variant 2)."
+        ],
+        "0.95": [
+          "Instant clarity, zero guesswork #1.",
+          "Instant clarity, zero guesswork #2.",
+          "Instant clarity, zero guesswork #3.",
+          "Instant clarity, zero guesswork #4.",
+          "Instant clarity, zero guesswork #5."
+        ]
+      },
+      "1.2": {
+        "0.3": [
+          "Grounded support in seconds (variant 2).",
+          "Grounded support in seconds (variant 1).",
+          "Grounded support in seconds (variant 2).",
+          "Grounded support in seconds (variant 1).",
+          "Grounded support in seconds (variant 2)."
+        ],
+        "0.95": [
+          "Instant clarity, zero guesswork #1.",
+          "Instant clarity, zero guesswork #2.",
+          "Instant clarity, zero guesswork #3.",
+          "Instant clarity, zero guesswork #4.",
+          "Instant clarity, zero guesswork #5."
+        ]
+      }
+    }
+  },
+  "structured_extraction_pydantic": {
+    "plain_invalid": "2/5",
+    "json_mode_invalid": "0/5",
+    "plain_details": [
+      {
+        "index": 1,
+        "valid": true,
+        "data": {
+          "name": "Ananya Rao",
+          "skills": [
+            "Python",
+            "SQL",
+            "Spark",
+            "Airflow"
+          ],
+          "years_experience": 5
+        }
+      },
+      {
+        "index": 2,
+        "valid": false,
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "index": 3,
+        "valid": true,
+        "data": {
+          "name": "Meera Krishnan",
+          "skills": [
+            "PyTorch",
+            "Kubernetes",
+            "Terraform"
+          ],
+          "years_experience": 7
+        }
+      },
+      {
+        "index": 4,
+        "valid": false,
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      {
+        "index": 5,
+        "valid": true,
+        "data": {
+          "name": "Divya Menon",
+          "skills": [
+            "LangChain",
+            "Python",
+            "Redis"
+          ],
+          "years_experience": 6
+        }
+      }
+    ],
+    "json_mode_details": [
+      {
+        "index": 1,
+        "valid": true,
+        "data": {
+          "name": "Ananya Rao",
+          "skills": [
+            "Python",
+            "SQL",
+            "Spark",
+            "Airflow"
+          ],
+          "years_experience": 5
+        }
+      },
+      {
+        "index": 2,
+        "valid": true,
+        "data": {
+          "name": "Karthik Nair",
+          "skills": [
+            "FastAPI",
+            "PostgreSQL",
+            "Docker"
+          ],
+          "years_experience": 3
+        }
+      },
+      {
+        "index": 3,
+        "valid": true,
+        "data": {
+          "name": "Meera Krishnan",
+          "skills": [
+            "PyTorch",
+            "Kubernetes",
+            "Terraform"
+          ],
+          "years_experience": 7
+        }
+      },
+      {
+        "index": 4,
+        "valid": true,
+        "data": {
+          "name": "Siddharth Verma",
+          "skills": [
+            "Excel",
+            "Tableau",
+            "BigQuery"
+          ],
+          "years_experience": 2
+        }
+      },
+      {
+        "index": 5,
+        "valid": true,
+        "data": {
+          "name": "Divya Menon",
+          "skills": [
+            "LangChain",
+            "Python",
+            "Redis"
+          ],
+          "years_experience": 6
+        }
+      }
+    ]
+  },
+  "prompt_rewrites": [
+    {
+      "bad": "Fix this ticket.",
+      "improved": "Role: Support triage agent. Output JSON {category, priority, next_action} and a 1-sentence reply."
+    },
+    {
+      "bad": "Give me resume info.",
+      "improved": "Extract strictly valid JSON matching {name: str, skills: list[str], years_experience: int}; use null if missing."
+    },
+    {
+      "bad": "Tell me if this is good.",
+      "improved": "Rate 1-5 on accuracy, grounding, and tone. Return JSON {score, reason} citing any missing facts."
+    }
+  ]
+}
